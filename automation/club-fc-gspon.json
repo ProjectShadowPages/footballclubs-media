@@ -1,0 +1,86 @@
+{
+ "slug": "fc-gspon",
+ "name": "FC Gspon",
+ "short": "FC GSPON",
+ "city": "Gspon",
+ "country": "SWITZERLAND",
+ "flag_file": "Flag_of_Switzerland.svg",
+ "colours": [],
+ "accent": [
+  70,
+  180,
+  100
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Gspon_Fussballplatz.jpg",
+  "credit": "Photo: Whgler / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "hook": [
+  "THIS PITCH IS",
+  "REACHED BY",
+  "*CABLE CAR"
+ ],
+ "profile": [
+  [
+   "FOUNDED",
+   "1974"
+  ],
+  [
+   "VILLAGE",
+   "Gspon, Staldenried, Valais, Switzerland"
+  ],
+  [
+   "STADIUM",
+   "Ottmar Hitzfeld Arena"
+  ],
+  [
+   "TEAMS",
+   "Men's and women's team (since 2008)"
+  ],
+  [
+   "ENTRY",
+   "Free"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "2,000 M",
+   "head": "ABOVE SEA LEVEL",
+   "body": "About 2,000 metres up – often called Europe's highest football stadium.",
+   "photo": {
+    "file": "Ottmar_Hitzfeld_Arena_with_Mountain_View.jpg",
+    "credit": "Photo: Paradise Chronicle / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "big": "8",
+   "head": "PLAYERS PER SIDE",
+   "body": "The pitch is smaller than normal, so teams play eight against eight, with no offside rule.",
+   "photo": null
+  },
+  {
+   "big": "1,000",
+   "head": "BALLS LOST, SAYS CLUB LEGEND",
+   "body": "A safety net on three sides stops balls from falling into the valley.",
+   "photo": null
+  },
+  {
+   "big": "2009",
+   "head": "A SWISS COACH PAID FOR THE TURF",
+   "body": "Former Switzerland coach Ottmar Hitzfeld paid for the artificial pitch. It now carries his name.",
+   "photo": null
+  },
+  {
+   "big": "2008",
+   "head": "A EURO FOR MOUNTAIN VILLAGES",
+   "body": "The first European Championship of Mountain Villages ran alongside Euro 2008. Spain beat Sweden in the final.",
+   "photo": null
+  }
+ ],
+ "question": "Would you take a cable car to an away game?",
+ "music": "jonasblakewood-upbeat-indie-rock-641654.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ottmar_Hitzfeld_Arena"
+ ]
+}

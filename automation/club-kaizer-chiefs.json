@@ -1,0 +1,96 @@
+{
+ "slug": "kaizer-chiefs",
+ "name": "Kaizer Chiefs",
+ "short": "KAIZER CHIEFS",
+ "city": "Johannesburg",
+ "country": "SOUTH AFRICA",
+ "flag_file": "Flag_of_South_Africa.svg",
+ "colours": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   250,
+   190,
+   0
+  ]
+ ],
+ "accent": [
+  250,
+  190,
+  0
+ ],
+ "logo": null,
+ "cover": {
+  "file": "FNB_Stadium_and_mooifontein_Arrial_View_-_panoramio.jpg",
+  "credit": "Photo: fading / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "hook": [
+  "THIS CLUB IS",
+  "NAMED AFTER A",
+  "*TEAM IN THE USA"
+ ],
+ "profile": [
+  [
+   "FOUNDED",
+   "7 January 1970"
+  ],
+  [
+   "CITY",
+   "Johannesburg, South Africa (roots in Soweto)"
+  ],
+  [
+   "COLOURS",
+   "Black and gold"
+  ],
+  [
+   "NICKNAME",
+   "AmaKhosi (Kings)"
+  ],
+  [
+   "FOUNDER",
+   "Kaizer Motaung"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1970",
+   "head": "BORN IN SOWETO",
+   "body": "Kaizer Motaung founded the club at his childhood home in Phefeni, Orlando West, Soweto.",
+   "photo": null
+  },
+  {
+   "big": "ATLANTA",
+   "head": "A NAME FROM THE USA",
+   "body": "Motaung had played for the Atlanta Chiefs. He combined his own first name with theirs.",
+   "photo": null
+  },
+  {
+   "big": "1968",
+   "head": "ROOKIE OF THE YEAR",
+   "body": "Before founding the club, Motaung was voted North American Soccer League Rookie of the Year in 1968.",
+   "photo": null
+  },
+  {
+   "big": "94,700",
+   "head": "SEATS AT FNB STADIUM",
+   "body": "About 94,700 seats. Chiefs play many of their home games here, in Johannesburg.",
+   "photo": null
+  },
+  {
+   "big": "KINGS",
+   "head": "AMAKHOSI",
+   "body": "Fans call the club AmaKhosi, Zulu for 'Kings' or 'Chiefs'. The big rival: Orlando Pirates, Motaung's former club.",
+   "photo": null
+  }
+ ],
+ "question": "If you founded a club, which team would you name it after?",
+ "music": "prettyjohn1-sports-football-soccer-music-499975.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kaizer_Chiefs_F.C.",
+  "https://www.goal.com/en-ae/news/goalpedia-how-did-kaizer-chiefs-get-their-name/1j7zn19vd8zs51b1oczn1hwxgx",
+  "https://kaizerchiefs.com/club/history"
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "slug": "athletic-club",
+ "name": "Athletic Club",
+ "short": "ATHLETIC CLUB",
+ "city": "Bilbao",
+ "country": "SPAIN",
+ "flag_file": "Flag_of_Spain.svg",
+ "colours": [
+  [
+   238,
+   37,
+   35
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "accent": [
+  238,
+  37,
+  35
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Bilbao_-_Nuevo_Estadio_San_Mamés_1.jpg",
+  "credit": "Photo: Zarateman / Wikimedia Commons, CC0"
+ },
+ "hook": [
+  "ONLY BASQUE",
+  "PLAYERS. NEVER",
+  "*RELEGATED."
+ ],
+ "profile": [
+  [
+   "FOUNDED",
+   "1898"
+  ],
+  [
+   "CITY",
+   "Bilbao, Basque Country, Spain"
+  ],
+  [
+   "COLOURS",
+   "Red and white stripes, black shorts"
+  ],
+  [
+   "NICKNAME",
+   "Lehoiak (The Lions)"
+  ],
+  [
+   "STADIUM",
+   "San Mamés (53,289 seats)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "3",
+   "head": "CLUBS NEVER RELEGATED FROM LA LIGA",
+   "body": "Athletic, Real Madrid and Barcelona have played every top-flight season since 1929.",
+   "photo": null
+  },
+  {
+   "big": "BASQUE",
+   "head": "ONLY HOME-GROWN PLAYERS",
+   "body": "The club signs only players born or trained in the greater Basque Country, in Spain and France.",
+   "photo": null
+  },
+  {
+   "big": "LIONS",
+   "head": "WHY THEY ARE THE LIONS",
+   "body": "The nickname comes from the San Mamés church, named after a saint thrown to the lions by the Romans.",
+   "photo": null
+  },
+  {
+   "big": "335",
+   "head": "GOALS BY TELMO ZARRA",
+   "body": "The club's all-time top scorer. La Liga's top-scorer award is named after another Athletic striker: Pichichi.",
+   "photo": null
+  },
+  {
+   "big": "2024",
+   "head": "CUP WIN ON PENALTIES",
+   "body": "Athletic beat Mallorca 4–2 on penalties to win their 24th official Copa del Rey.",
+   "photo": null
+  }
+ ],
+ "question": "Could your club win with only local players?",
+ "music": "kulakovka-upbeat-energetic-rock-614902.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Athletic_Bilbao",
+  "https://en.wikipedia.org/wiki/List_of_Athletic_Bilbao_records_and_statistics"
+ ]
+}

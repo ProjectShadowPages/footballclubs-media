@@ -62,6 +62,8 @@ def darken(im, top=0.15, bottom=0.85):
 
 def colour_bar(d, x, y, w, h, cols):
     n = len(cols)
+    if n == 0:
+        return
     for i, c in enumerate(cols):
         d.rectangle([x + i * w // n, y, x + (i + 1) * w // n, y + h], fill=tuple(c))
     d.rectangle([x, y, x + w, y + h], outline=WHITE, width=3)

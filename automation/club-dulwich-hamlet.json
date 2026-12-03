@@ -1,0 +1,98 @@
+{
+ "slug": "dulwich-hamlet",
+ "name": "Dulwich Hamlet",
+ "short": "DULWICH HAMLET",
+ "city": "London",
+ "country": "ENGLAND",
+ "flag_file": "Flag_of_England.svg",
+ "colours": [
+  [
+   240,
+   150,
+   190
+  ],
+  [
+   30,
+   40,
+   90
+  ]
+ ],
+ "accent": [
+  240,
+  150,
+  190
+ ],
+ "logo": {
+  "file": "Dulwich_Hamlet_F.C._logo.png",
+  "credit": "Crest: Dulwich Hamlet F.C. / Wikimedia Commons, public domain"
+ },
+ "cover": {
+  "file": "Dulwich_Hamlet_2_Lewes_1_16_04_2016-8171.jpg",
+  "credit": "Photo: James Boyes / Wikimedia Commons, CC BY 2.0"
+ },
+ "hook": [
+  "LOCKED OUT OF",
+  "THEIR HOME",
+  "*GROUND"
+ ],
+ "profile": [
+  [
+   "FOUNDED",
+   "1893"
+  ],
+  [
+   "AREA",
+   "East Dulwich, London, England"
+  ],
+  [
+   "COLOURS",
+   "Pink and navy blue"
+  ],
+  [
+   "LEAGUE",
+   "Isthmian League Premier Division (7th tier)"
+  ],
+  [
+   "GROUND",
+   "Champion Hill (3,334)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "2018",
+   "head": "FORCED OUT OF CHAMPION HILL",
+   "body": "The ground's owner, a property developer, forced the club out in March 2018. Dulwich returned that December.",
+   "photo": null
+  },
+  {
+   "big": "PINK",
+   "head": "WHY PINK AND NAVY",
+   "body": "Pink from Westminster School, navy from Dulwich College: the old schools of the Lloyd brothers, who, the club says, taught the early team to play.",
+   "photo": null
+  },
+  {
+   "big": "1893",
+   "head": "A FRIENDSHIP CLUB IN HAMBURG",
+   "body": "Dulwich are friends with Altona 93, founded the same year. In 2018 they played in Hamburg to mark both clubs' 125th birthday.",
+   "photo": null
+  },
+  {
+   "big": "427",
+   "head": "GOALS BY EDGAR KAIL",
+   "body": "The club record. He won three England caps in 1929 and turned down professional clubs to stay.",
+   "photo": null
+  },
+  {
+   "big": "4",
+   "head": "FA AMATEUR CUP WINS",
+   "body": "In 1920, 1932, 1934 and 1937. The old ground hosted matches at the 1948 Olympics.",
+   "photo": null
+  }
+ ],
+ "question": "Would you wear pink for your club?",
+ "music": "monume-upbeat-rock-rock-upbeat-636456.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dulwich_Hamlet_F.C.",
+  "https://dulwichhamletfc.co.uk/club-news/our-25-26-kits"
+ ]
+}
