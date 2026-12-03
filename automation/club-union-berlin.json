@@ -1,0 +1,100 @@
+{
+ "slug": "union-berlin",
+ "name": "1. FC Union Berlin",
+ "short": "UNION BERLIN",
+ "city": "Berlin",
+ "country": "GERMANY",
+ "flag_file": "Flag_of_Germany.svg",
+ "colours": [
+  [
+   213,
+   0,
+   50
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "accent": [
+  235,
+  40,
+  60
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Weihnachtssingen_2011.jpg",
+  "credit": "Photo: Der Robert / Wikimedia Commons, CC BY 2.0"
+ },
+ "hook": [
+  "27,500 PEOPLE",
+  "SANG CAROLS",
+  "*IN THIS STADIUM"
+ ],
+ "profile": [
+  [
+   "FOUNDED",
+   "20 January 1966 (roots: 1906)"
+  ],
+  [
+   "CITY",
+   "Berlin, Germany"
+  ],
+  [
+   "COLOURS",
+   "Red and white"
+  ],
+  [
+   "NICKNAME",
+   "Die Eisernen (The Iron Ones)"
+  ],
+  [
+   "MEMBERS",
+   "72,172 (June 2026)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "89",
+   "head": "FANS AT THE FIRST CAROL NIGHT",
+   "body": "Christmas carol singing began in 2003 with 89 fans. In 2013, 27,500 people came.",
+   "photo": {
+    "file": "Stadion_An_der_Alten_Försterei,_Weihnachtssingen_2019_steht.jpeg",
+    "credit": "Photo: Berlinschneid / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "big": "140,000",
+   "head": "HOURS OF FAN WORK",
+   "body": "In 2008, more than 2,000 supporters volunteered to rebuild their own stadium, An der Alten Försterei.",
+   "photo": {
+    "file": "Alte_Försterei_Gegengerade.jpg",
+    "credit": "Photo: Der Sepp. / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "big": "BLOOD",
+   "head": "FANS BLED FOR THEIR CLUB",
+   "body": "In 2004, supporters donated blood and gave the money to the club to help save its licence.",
+   "photo": null
+  },
+  {
+   "big": "800+",
+   "head": "SOFAS ON THE PITCH",
+   "body": "For the 2014 World Cup, fans put more than 800 sofas on the pitch in front of a big screen.",
+   "photo": null
+  },
+  {
+   "big": "2023",
+   "head": "FROM 3RD TIER TO CHAMPIONS LEAGUE",
+   "body": "Third-tier champions in 2009, Bundesliga from 2019, Champions League group stage in 2023.",
+   "photo": null
+  }
+ ],
+ "question": "Would you sing carols with 27,500 strangers?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/1._FC_Union_Berlin"
+ ],
+ "music": "sub_clair-upbeat-571898.mp3"
+}

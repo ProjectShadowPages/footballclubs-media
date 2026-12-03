@@ -1,0 +1,97 @@
+{
+ "slug": "forest-green-rovers",
+ "name": "Forest Green Rovers",
+ "short": "FOREST GREEN ROVERS",
+ "city": "Nailsworth",
+ "country": "ENGLAND",
+ "flag_file": "Flag_of_England.svg",
+ "colours": [
+  [
+   166,
+   206,
+   57
+  ],
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "accent": [
+  166,
+  206,
+  57
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Forest_Green_Rovers_v_Cardiff_City,_15_July_2015_(19543114299).jpg",
+  "credit": "Photo: Jon Candy / Wikimedia Commons, CC BY-SA 2.0"
+ },
+ "hook": [
+  "THE WORLD'S",
+  "FIRST",
+  "*VEGAN CLUB"
+ ],
+ "profile": [
+  [
+   "FOUNDED",
+   "25 October 1889"
+  ],
+  [
+   "TOWN",
+   "Nailsworth, Gloucestershire, England"
+  ],
+  [
+   "COLOURS",
+   "Lime green and black"
+  ],
+  [
+   "NICKNAME",
+   "The Green"
+  ],
+  [
+   "OWNER",
+   "Dale Vince (since 2010)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "2015",
+   "head": "WORLD'S FIRST VEGAN CLUB",
+   "body": "Forest Green became the world's first vegan football club. FIFA called it the greenest team in the world.",
+   "photo": null
+  },
+  {
+   "big": "180",
+   "head": "SOLAR PANELS ON THE STAND",
+   "body": "Installed in 2011, the same year work began on an entirely organic pitch.",
+   "photo": null
+  },
+  {
+   "big": "2021",
+   "head": "A KIT MADE WITH COFFEE GROUNDS",
+   "body": "The first team to play in a kit made from recycled plastic and coffee grounds.",
+   "photo": null
+  },
+  {
+   "big": "2017",
+   "head": "SMALLEST TOWN EVER IN THE FOOTBALL LEAGUE",
+   "body": "Promotion in 2017 made Nailsworth the smallest town ever to host a Football League club.",
+   "photo": {
+    "file": "Forest_Green_Rovers_v_Cardiff_City,_15_July_2015_(19703525516).jpg",
+    "credit": "Photo: Jon Candy / Wikimedia Commons, CC BY-SA 2.0"
+   }
+  },
+  {
+   "big": "2020",
+   "head": "A FOOTBALL STAR AS SHAREHOLDER",
+   "body": "Spain defender Héctor Bellerín became the club's second-largest shareholder.",
+   "photo": null
+  }
+ ],
+ "question": "Would you swap your stadium burger for a vegan one?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Forest_Green_Rovers_F.C."
+ ],
+ "music": "bombinsound-action-travel-version-2-get-crazy-615507.mp3"
+}

@@ -1,0 +1,101 @@
+{
+ "slug": "boca-juniors",
+ "name": "Club Atlético Boca Juniors",
+ "short": "BOCA JUNIORS",
+ "city": "Buenos Aires",
+ "country": "ARGENTINA",
+ "flag_file": "Flag_of_Argentina.svg",
+ "colours": [
+  [
+   16,
+   52,
+   166
+  ],
+  [
+   253,
+   208,
+   0
+  ]
+ ],
+ "accent": [
+  253,
+  208,
+  0
+ ],
+ "logo": {
+  "file": "Escudo_del_Club_Atletico_Boca_Juniors_2026.png",
+  "credit": "Crest: Wikimedia Commons, public domain"
+ },
+ "cover": {
+  "file": "La_Bombonera_-_Buenos_Aires_-_Argentina.jpg",
+  "credit": "Photo: Diego Delso / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "hook": [
+  "A PASSING SHIP",
+  "GAVE THIS CLUB",
+  "*ITS COLOURS"
+ ],
+ "profile": [
+  [
+   "FOUNDED",
+   "3 April 1905"
+  ],
+  [
+   "CITY",
+   "La Boca, Buenos Aires, Argentina"
+  ],
+  [
+   "COLOURS",
+   "Blue and gold"
+  ],
+  [
+   "STADIUM",
+   "La Bombonera"
+  ],
+  [
+   "FOUNDERS",
+   "Sons of Italian immigrants, mostly from Genoa"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1906",
+   "head": "THE SWEDISH SHIP LEGEND",
+   "body": "Legend says Boca took the colours of the flag of the first ship to sail into the port. It was Swedish: blue and yellow.",
+   "photo": null
+  },
+  {
+   "big": "1953",
+   "head": "THE CHOCOLATE BOX",
+   "body": "La Bombonera got its nickname after a third tier was added in 1953. One side stands almost vertical.",
+   "photo": {
+    "file": "Bombonera_01.jpg",
+    "credit": "Photo: Sangianense / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "big": "6",
+   "head": "COPA LIBERTADORES TITLES",
+   "body": "Plus 3 Intercontinental Cups and 35 Argentine league titles.",
+   "photo": null
+  },
+  {
+   "big": "236",
+   "head": "GOALS BY MARTÍN PALERMO",
+   "body": "The club's record scorer. Diego Maradona and Juan Román Riquelme also played for Boca.",
+   "photo": null
+  },
+  {
+   "big": "JAPAN",
+   "head": "FAN CLUBS FAR FROM HOME",
+   "body": "Boca fan clubs exist in Japan, Israel, Spain and Russia. Its Intercontinental Cup wins in Japan made it popular there.",
+   "photo": null
+  }
+ ],
+ "question": "Would you dare to stand on the vertical side?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Boca_Juniors"
+ ],
+ "hook_note": "according to legend",
+ "music": "the_mountain-upbeat-upbeat-music-567445.mp3"
+}
