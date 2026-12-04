@@ -36,7 +36,7 @@
   ],
   [
    "TEAMS",
-   "Men's and women's team (since 2008)"
+   "Men's, women's and seniors' teams"
   ],
   [
    "ENTRY",
@@ -86,5 +86,8 @@
  "story": {
   "head": "UP BY CABLE CAR",
   "body": "The pitch lies high above the valley in the Swiss Alps. Teams and fans travel up by cable car."
- }
+ },
+ "notes": [
+  "Teams (men, women, seniors): stated by Lars 04.12.2026; no web source found"
+ ]
 }
