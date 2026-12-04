@@ -105,10 +105,13 @@ class Club:
         if self.c.get("hook_note"):
             fn = font("Medium", 38); t = "(" + self.c["hook_note"] + ")"
             d.text(((W - d.textlength(t, font=fn)) / 2, y + 10), t, font=fn, fill=WHITE); y += 60
-        fn = font("Bold", 52); t = self.c["name"]
-        y2 = H - (560 if short else 250)
-        text_block(d, 0, y2, t, fn, WHITE, W - 120, center_w=W)
-        colour_bar(d, (W - 300) // 2, y2 + 80 + (fn.size if d.textlength(t, font=fn) > W - 120 else 0), 300, 26, self.c["colours"])
+        # club name: big, one line, short form in capitals
+        t = self.c.get("short", self.c["name"]).upper()
+        fn = font("ExtraBold", 120 if short else 110)
+        while d.textlength(t, font=fn) > W - 90: fn = font("ExtraBold", fn.size - 4)
+        y2 = H - (620 if short else 330)
+        d.text(((W - d.textlength(t, font=fn)) / 2, y2), t, font=fn, fill=WHITE)
+        colour_bar(d, (W - 360) // 2, y2 + int(fn.size * 1.25), 360, 30, self.c["colours"])
         fc = font("Medium", 26); cr = self.c["cover"]["credit"]
         d.text(((W - d.textlength(cr, font=fc)) / 2, H - (420 if short else 60)), cr, font=fc, fill=WHITE)
         return im
@@ -165,6 +168,22 @@ class Club:
             d.text(((W - d.textlength(t, font=fc)) / 2, H - (420 if short else 60)), t, font=fc, fill=WHITE)
         return im
 
+    def slide_story(self, W, H, short=False):
+        st = self.c["story"]
+        im = cover_crop(self.cover, W, H).filter(ImageFilter.GaussianBlur(14))
+        im = ImageEnhance.Brightness(im).enhance(0.25); d = ImageDraw.Draw(im)
+        d.rectangle([0, 0, W, 14], fill=self.acc)
+        self.paste_logo(im, 40, 50, 110)
+        fl = self.flag_img(60); im.paste(fl, (W - 40 - fl.width, 75))
+        y = H * (0.22 if not short else 0.24)
+        fl_ = font("Bold", 40 if not short else 48); t = "THE STORY"
+        d.text(((W - d.textlength(t, font=fl_)) / 2, y), t, font=fl_, fill=self.acc); y += fl_.size + 20
+        d.rectangle([(W - 160) // 2, y, (W + 160) // 2, y + 8], fill=self.acc); y += 50
+        fh, fb = (font("ExtraBold", 70), font("Medium", 46)) if not short else (font("ExtraBold", 86), font("Medium", 58))
+        y = text_block(d, 0, y, st["head"], fh, WHITE, W - 120, lh=1.1, center_w=W) + 45
+        text_block(d, 0, y, st["body"], fb, WHITE, W - 140, lh=1.35, center_w=W)
+        return im
+
     def slide_end(self, W, H, short=False):
         im = Image.new("RGB", (W, H), BLACK); d = ImageDraw.Draw(im)
         s = 420 if not short else 560; self.paste_logo(im, (W - s) // 2, int(H * 0.16), s)
@@ -178,7 +197,7 @@ class Club:
     def post_images(self):
         W, H = 1000, 1500
         best = max(range(len(self.c["facts"])), key=lambda i: 1 if self.c["facts"][i].get("photo") else 0)
-        imgs = [self.slide_cover(W, H), self.slide_profile(W, H), self.slide_fact(W, H, 0), self.slide_end(W, H)]
+        imgs = [self.slide_cover(W, H), self.slide_story(W, H), self.slide_profile(W, H), self.slide_end(W, H)]
         paths = []
         for n, im in enumerate(imgs, 1):
             p = os.path.join(self.out, f"{self.c['slug']}-post-{n}.jpg"); im.save(p, quality=90); paths.append(p)
@@ -186,7 +205,7 @@ class Club:
 
     def short(self):
         W, H = 1080, 1920
-        frames = [(self.slide_cover(W, H, True), 3.5), (self.slide_profile(W, H, True), 7.0)]
+        frames = [(self.slide_cover(W, H, True), 3.5), (self.slide_story(W, H, True), 7.5), (self.slide_profile(W, H, True), 7.0)]
         for i in range(len(self.c["facts"])):
             frames.append((self.slide_fact(W, H, i, True), 6.2))
         frames.append((self.slide_end(W, H, True), 3.0))
@@ -219,7 +238,7 @@ class Club:
         filt.append(f"[{len(clips)}:a]atrim=0:{total:.2f},afade=t=in:d=0.5,afade=t=out:st={total-1.5:.2f}:d=1.5,volume=0.8[a]")
         out = os.path.join(self.out, f"{self.c['slug']}-short.mp4")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(filt),
-                        "-map", last, "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+                        "-map", last, "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-profile:v", "high", "-preset", "veryfast", "-crf", "21",
                         "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-t", f"{total:.2f}", out], check=True)
         # keep stills for checking
         for n, (im, _) in enumerate(frames): im.save(os.path.join(self.out, f"{self.c['slug']}-short-{n+1:02d}.jpg"), quality=85)

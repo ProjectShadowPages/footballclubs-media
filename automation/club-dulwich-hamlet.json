@@ -59,12 +59,6 @@
  ],
  "facts": [
   {
-   "big": "2018",
-   "head": "FORCED OUT OF CHAMPION HILL",
-   "body": "The ground's owner, a property developer, forced the club out in March 2018. Dulwich returned that December.",
-   "photo": null
-  },
-  {
    "big": "PINK",
    "head": "WHY PINK AND NAVY",
    "body": "Pink from Westminster School, navy from Dulwich College: the old schools of the Lloyd brothers, who, the club says, taught the early team to play.",
@@ -94,5 +88,9 @@
  "sources": [
   "https://en.wikipedia.org/wiki/Dulwich_Hamlet_F.C.",
   "https://dulwichhamletfc.co.uk/club-news/our-25-26-kits"
- ]
+ ],
+ "story": {
+  "head": "FORCED OUT IN 2018",
+  "body": "In March 2018, the ground's owner, a property developer, forced the club out of Champion Hill. Dulwich played elsewhere and returned that December."
+ }
 }

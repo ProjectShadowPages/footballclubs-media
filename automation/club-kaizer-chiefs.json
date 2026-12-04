@@ -62,12 +62,6 @@
    "photo": null
   },
   {
-   "big": "ATLANTA",
-   "head": "A NAME FROM THE USA",
-   "body": "Motaung had played for the Atlanta Chiefs. He combined his own first name with theirs.",
-   "photo": null
-  },
-  {
    "big": "1968",
    "head": "ROOKIE OF THE YEAR",
    "body": "Before founding the club, Motaung was voted North American Soccer League Rookie of the Year in 1968.",
@@ -92,5 +86,9 @@
   "https://en.wikipedia.org/wiki/Kaizer_Chiefs_F.C.",
   "https://www.goal.com/en-ae/news/goalpedia-how-did-kaizer-chiefs-get-their-name/1j7zn19vd8zs51b1oczn1hwxgx",
   "https://kaizerchiefs.com/club/history"
- ]
+ ],
+ "story": {
+  "head": "A NAME FROM THE USA",
+  "body": "Founder Kaizer Motaung had played for the Atlanta Chiefs in the USA. When he founded his own club in Soweto in 1970, he combined his first name with theirs."
+ }
 }

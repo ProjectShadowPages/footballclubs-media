@@ -56,15 +56,6 @@
  ],
  "facts": [
   {
-   "big": "89",
-   "head": "FANS AT THE FIRST CAROL NIGHT",
-   "body": "Christmas carol singing began in 2003 with 89 fans. In 2013, 27,500 people came.",
-   "photo": {
-    "file": "Stadion_An_der_Alten_Försterei,_Weihnachtssingen_2019_steht.jpeg",
-    "credit": "Photo: Berlinschneid / Wikimedia Commons, CC BY-SA 4.0"
-   }
-  },
-  {
    "big": "140,000",
    "head": "HOURS OF FAN WORK",
    "body": "In 2008, more than 2,000 supporters volunteered to rebuild their own stadium, An der Alten Försterei.",
@@ -96,5 +87,9 @@
  "sources": [
   "https://en.wikipedia.org/wiki/1._FC_Union_Berlin"
  ],
- "music": "sub_clair-upbeat-571898.mp3"
+ "music": "sub_clair-upbeat-571898.mp3",
+ "story": {
+  "head": "CAROLS IN A FOOTBALL STADIUM",
+  "body": "It began in 2003, when 89 Union fans met in their stadium to sing Christmas carols together. In 2013, 27,500 people came."
+ }
 }

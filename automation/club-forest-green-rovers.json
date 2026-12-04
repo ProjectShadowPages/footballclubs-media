@@ -56,12 +56,6 @@
  ],
  "facts": [
   {
-   "big": "2015",
-   "head": "WORLD'S FIRST VEGAN CLUB",
-   "body": "Forest Green became the world's first vegan football club. FIFA called it the greenest team in the world.",
-   "photo": null
-  },
-  {
    "big": "180",
    "head": "SOLAR PANELS ON THE STAND",
    "body": "Installed in 2011, the same year work began on an entirely organic pitch.",
@@ -93,5 +87,9 @@
  "sources": [
   "https://en.wikipedia.org/wiki/Forest_Green_Rovers_F.C."
  ],
- "music": "bombinsound-action-travel-version-2-get-crazy-615507.mp3"
+ "music": "bombinsound-action-travel-version-2-get-crazy-615507.mp3",
+ "story": {
+  "head": "THE WORLD'S FIRST VEGAN CLUB",
+  "body": "In 2015, Forest Green Rovers became the world's first vegan football club. FIFA later called them the greenest team in the world."
+ }
 }

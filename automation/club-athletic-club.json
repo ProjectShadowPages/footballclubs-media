@@ -62,12 +62,6 @@
    "photo": null
   },
   {
-   "big": "BASQUE",
-   "head": "ONLY HOME-GROWN PLAYERS",
-   "body": "The club signs only players born or trained in the greater Basque Country, in Spain and France.",
-   "photo": null
-  },
-  {
    "big": "LIONS",
    "head": "WHY THEY ARE THE LIONS",
    "body": "The nickname comes from the San Mamés church, named after a saint thrown to the lions by the Romans.",
@@ -91,5 +85,9 @@
  "sources": [
   "https://en.wikipedia.org/wiki/Athletic_Bilbao",
   "https://en.wikipedia.org/wiki/List_of_Athletic_Bilbao_records_and_statistics"
- ]
+ ],
+ "story": {
+  "head": "THE BASQUE RULE",
+  "body": "Athletic signs only players born or trained in the greater Basque Country. Even so, only Athletic, Real Madrid and Barcelona have never been relegated from La Liga."
+ }
 }

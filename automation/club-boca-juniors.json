@@ -59,12 +59,6 @@
  ],
  "facts": [
   {
-   "big": "1906",
-   "head": "THE SWEDISH SHIP LEGEND",
-   "body": "Legend says Boca took the colours of the flag of the first ship to sail into the port. It was Swedish: blue and yellow.",
-   "photo": null
-  },
-  {
    "big": "1953",
    "head": "THE CHOCOLATE BOX",
    "body": "La Bombonera got its nickname after a third tier was added in 1953. One side stands almost vertical.",
@@ -97,5 +91,9 @@
   "https://en.wikipedia.org/wiki/Boca_Juniors"
  ],
  "hook_note": "according to legend",
- "music": "the_mountain-upbeat-upbeat-music-567445.mp3"
+ "music": "the_mountain-upbeat-upbeat-music-567445.mp3",
+ "story": {
+  "head": "THE SWEDISH SHIP LEGEND",
+  "body": "In 1906, so the legend goes, Boca decided to take the colours of the flag of the first ship to sail into the port. It was Swedish: blue and yellow."
+ }
 }

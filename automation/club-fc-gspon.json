@@ -82,5 +82,9 @@
  "music": "jonasblakewood-upbeat-indie-rock-641654.mp3",
  "sources": [
   "https://en.wikipedia.org/wiki/Ottmar_Hitzfeld_Arena"
- ]
+ ],
+ "story": {
+  "head": "UP BY CABLE CAR",
+  "body": "The pitch lies about 2,000 metres up in the Swiss Alps. Teams and fans travel up by cable car."
+ }
 }
