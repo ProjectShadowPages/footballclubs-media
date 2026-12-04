@@ -171,7 +171,7 @@ Photos: Whgler, Paradise Chronicle / Wikimedia Commons, CC BY-SA 4.0
 - Title: Dulwich Hamlet: locked out of their home ground #shorts
 - Description:
   In March 2018, the owner of Champion Hill forced Dulwich Hamlet out of their home ground. In December they were back.
-  Would you wear pink for your club?
+  Would you stand by your club if it lost its ground?
   Photo: James Boyes / Wikimedia Commons, CC BY 2.0; crest: public domain
   #dulwichhamlet #football #shorts
 - Tags: Dulwich Hamlet, Champion Hill, non-league football, London football, Isthmian League, football clubs of the world, soccer
@@ -186,7 +186,7 @@ Photos: Whgler, Paradise Chronicle / Wikimedia Commons, CC BY-SA 4.0
 
 **Bluesky – image post (post-1 to post-4)**
 In March 2018, Dulwich Hamlet were forced out of their home ground by its owner, a property developer. That December, they were back at Champion Hill. 🏴󠁧󠁢󠁥󠁮󠁧󠁿
-Would you wear pink for your club? #football
+Would you stand by your club if it lost its ground? #football
 Photo: James Boyes / Wikimedia Commons, CC BY 2.0
 
 **Bluesky – video post (Short)**
