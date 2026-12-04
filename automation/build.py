@@ -93,9 +93,9 @@ class Club:
     # ---------- slides (generic W x H) ----------
     def slide_cover(self, W, H, short=False):
         im = darken(cover_crop(self.cover, W, H)); d = ImageDraw.Draw(im)
-        self.paste_logo(im, 40, 40, 150 if not short else 170)
-        fl = self.flag_img(70 if not short else 80); im.paste(fl, (W - 40 - fl.width, 70))
-        d.rectangle([W - 41 - fl.width, 69, W - 40, 70 + fl.height], outline=WHITE, width=2)
+        m = 90 if short else 40
+        self.paste_logo(im, m, m, 150 if not short else 170)
+        fl = self.flag_img(70 if not short else 80); im.paste(fl, (W - m - fl.width, m + 30))
         f = font("ExtraBold", 104 if not short else 116)
         lines = self.c["hook"]; y = H * 0.50 - len(lines) * f.size * 1.08 / 2
         for l in lines:
@@ -119,8 +119,9 @@ class Club:
     def slide_profile(self, W, H, short=False):
         im = Image.new("RGB", (W, H), BLACK); d = ImageDraw.Draw(im)
         d.rectangle([0, 0, W, 14], fill=self.acc)
-        self.paste_logo(im, 40, 50, 120)
-        fl = self.flag_img(70); im.paste(fl, (W - 40 - fl.width, 75))
+        m = 90 if short else 40
+        self.paste_logo(im, m, m + 10, 120)
+        fl = self.flag_img(70); im.paste(fl, (W - m - fl.width, m + 35))
         y = 230 if not short else 260
         y = text_block(d, 60, y, self.c["name"].upper(), font("ExtraBold", 70 if not short else 84), WHITE, W - 120, lh=1.1) + 20
         colour_bar(d, 60, y, W - 120, 40, self.c["colours"]); y += 90
@@ -147,8 +148,9 @@ class Club:
         d = ImageDraw.Draw(im)
         lay = self.layout
         d.rectangle([0, 0, W, 14], fill=self.acc)
-        self.paste_logo(im, 40, 50, 110)
-        fl = self.flag_img(60); im.paste(fl, (W - 40 - fl.width, 75))
+        m = 90 if short else 40
+        self.paste_logo(im, m, m + 10, 110)
+        fl = self.flag_img(60); im.paste(fl, (W - m - fl.width, m + 35))
         fb = font("ExtraBold", 190 if not short else 210)
         while d.textlength(fct["big"], font=fb) > W - 100: fb = font("ExtraBold", fb.size - 8)
         y = H * (0.28 if not short else 0.27)
@@ -173,8 +175,9 @@ class Club:
         im = cover_crop(self.cover, W, H).filter(ImageFilter.GaussianBlur(14))
         im = ImageEnhance.Brightness(im).enhance(0.25); d = ImageDraw.Draw(im)
         d.rectangle([0, 0, W, 14], fill=self.acc)
-        self.paste_logo(im, 40, 50, 110)
-        fl = self.flag_img(60); im.paste(fl, (W - 40 - fl.width, 75))
+        m = 90 if short else 40
+        self.paste_logo(im, m, m + 10, 110)
+        fl = self.flag_img(60); im.paste(fl, (W - m - fl.width, m + 35))
         y = H * (0.22 if not short else 0.24)
         fl_ = font("Bold", 40 if not short else 48); t = "THE STORY"
         d.text(((W - d.textlength(t, font=fl_)) / 2, y), t, font=fl_, fill=self.acc); y += fl_.size + 20
@@ -209,13 +212,15 @@ class Club:
         for i in range(len(self.c["facts"])):
             frames.append((self.slide_fact(W, H, i, True), 6.2))
         frames.append((self.slide_end(W, H, True), 3.0))
+        for f in os.listdir(self.out):
+            if f.startswith(self.c["slug"] + "-short-") and f.endswith(".jpg"): os.remove(os.path.join(self.out, f))
         tmp = os.path.join(self.out, "tmp"); os.makedirs(tmp, exist_ok=True)
         clips = []
         for n, (im, dur) in enumerate(frames):
             p = os.path.join(tmp, f"f{n:02d}.png"); im.save(p)
             c = os.path.join(tmp, f"c{n:02d}.mp4"); fr = int(dur * 30)
             # slow zoom-in (Ken Burns) for movement
-            vf = (f"scale=2160:3840,zoompan=z='min(zoom+0.0006,1.06)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+            vf = (f"scale=2160:3840,zoompan=z='min(zoom+0.0004,1.04)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
                   f":d={fr}:s={W}x{H}:fps=30,format=yuv420p")
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", p, "-vf", vf, "-frames:v", str(fr),
                             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", c], check=True)
