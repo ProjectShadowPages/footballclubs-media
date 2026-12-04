@@ -158,7 +158,7 @@ Photo: Andrei Anghelov / Wikimedia Commons, CC BY-SA 4.0
 - Description: Born from a protest in 2005, owned by its members, with a ground its fans helped pay for. #fcunited #fanowned #manchester · Photo: Delusion23 / Wikimedia Commons, CC BY-SA 4.0
 
 **Pinterest – video pin (Short)**
-- Title: FC United: a fan-built stadium and a Benfica opening night
+- Title: FC United: a stadium the fans helped build and a Benfica opening night
 - Description: 37 seconds on FC United of Manchester: a £6.3m ground, Benfica as opening guests and a kit chosen by the members. #fcunited #footballfacts #nonleague · Photo: Delusion23 / Wikimedia Commons, CC BY-SA 4.0
 
 **Bluesky – image post (post-1 to post-4)**

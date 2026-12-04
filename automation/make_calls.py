@@ -4,7 +4,7 @@ import json, re, sys, datetime
 
 BASE = "https://projectshadowpages.github.io/footballclubs-media/media"
 CHANNEL = "https://www.youtube.com/channel/UC8Trw4gzr7Urh0bfth1Cq1A"
-BOARD = "Football Clubs of the World"
+BOARD = "275915983360228453"
 TIMES = {"yt": (16, 30), "bi": (18, 0), "pi": (19, 0), "bv": (20, 0), "pv": (21, 0)}
 OFFS = [4, -6, 9, -3, 11, -7, 2]
 
