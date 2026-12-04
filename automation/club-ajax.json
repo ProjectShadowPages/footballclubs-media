@@ -1,0 +1,87 @@
+{
+ "slug": "ajax",
+ "name": "AFC Ajax",
+ "short": "AJAX",
+ "city": "Amsterdam",
+ "country": "NETHERLANDS",
+ "flag_file": "Flag_of_the_Netherlands.svg",
+ "colours": [
+  [
+   210,
+   18,
+   46
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "accent": [
+  230,
+  40,
+  60
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Arena, Ajax stadion, Amsterdam.JPG",
+  "credit": "Photo: Alf van Beem / Wikimedia Commons, CC0"
+ },
+ "hook": [
+  "A GREEK HERO",
+  "DRAWN WITH",
+  "*11 LINES"
+ ],
+ "story": {
+  "head": "THE CREST THAT COUNTS THE TEAM",
+  "body": "Ajax is named after a hero of Greek legend, and his head has been on the crest since 1928. In 1990 the club redrew it with just eleven lines, one for each player on the pitch."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "1900"
+  ],
+  [
+   "CITY",
+   "Amsterdam, Netherlands"
+  ],
+  [
+   "COLOURS",
+   "Red and white"
+  ],
+  [
+   "LEAGUE",
+   "Eredivisie (top tier)"
+  ],
+  [
+   "STADIUM",
+   "Johan Cruijff ArenA"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "2025",
+   "head": "THE OLD HERO IS BACK",
+   "body": "For the club's 125th birthday, Ajax brought back its classic crest from 1928, with the detailed drawing of the hero."
+  },
+  {
+   "big": "3 IN A ROW",
+   "head": "EUROPEAN CUPS 1971, 1972 AND 1973",
+   "body": "Ajax won Europe's biggest club trophy three years running, and a fourth time in 1995."
+  },
+  {
+   "big": "CRUIJFF",
+   "head": "THE STADIUM HAS HIS NAME",
+   "body": "Since 2018 the stadium has carried the name of Johan Cruijff, the club's most famous player."
+  }
+ ],
+ "question": "Which crest in football do you like best?",
+ "music": "jonasblakewood-action-rock-626833.mp3",
+ "sources": [
+  "https://www.squawka.com/en/features/ajax-club-badge-name-dutch-football-ancient-greece-explained",
+  "https://www.footyheadlines.com/2020/04/full-afc-ajax-logo-history-meaning-120.html",
+  "https://footballshirtculture.com/crests/classic-ajax-logo-makes-a-permanent-comeback.html",
+  "https://en.wikipedia.org/wiki/AFC_Ajax"
+ ],
+ "notes": "Some sources date the 11-line crest to 1991. Celtic was replaced by Ajax because Celtic's shirt sponsor is a betting firm."
+}

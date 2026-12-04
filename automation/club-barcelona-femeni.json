@@ -1,0 +1,91 @@
+{
+ "slug": "barcelona-femeni",
+ "name": "FC Barcelona Femení",
+ "short": "BARÇA FEMENÍ",
+ "city": "Barcelona",
+ "country": "SPAIN",
+ "flag_file": "Flag_of_Spain.svg",
+ "colours": [
+  [
+   0,
+   77,
+   152
+  ],
+  [
+   165,
+   0,
+   68
+  ]
+ ],
+ "accent": [
+  237,
+  187,
+  0
+ ],
+ "logo": null,
+ "cover": {
+  "file": "FCB-WLF 2022 Women UCL football match (WR assistance 22 April) - view.jpg",
+  "credit": "Photo: Jove / Wikimedia Commons, CC0"
+ },
+ "hook": [
+  "91,648 FANS",
+  "CAME TO WATCH",
+  "*A WOMEN'S MATCH"
+ ],
+ "story": {
+  "head": "A WORLD RECORD AT CAMP NOU",
+  "body": "On 22 April 2022, 91,648 people came to Camp Nou for the Champions League semi-final against Wolfsburg. No women's football match had ever drawn a bigger crowd. Barça won 5–1."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "1970; part of Barça since 2002"
+  ],
+  [
+   "CITY",
+   "Barcelona, Spain"
+  ],
+  [
+   "COLOURS",
+   "Blue and garnet"
+  ],
+  [
+   "LEAGUE",
+   "Liga F (top tier)"
+  ],
+  [
+   "HOME GROUND",
+   "Estadi Johan Cruyff"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "TWICE",
+   "head": "A RECORD BROKEN TWICE IN ONE MONTH",
+   "body": "Three weeks earlier, 91,553 fans had already set a world record against Real Madrid. The old record had stood since 1999.",
+   "photo": {
+    "file": "Panoràmica Camp Nou de rècord mundial.2 (cropped).jpg",
+    "credit": "Photo: Jordi Roca / Wikimedia Commons, CC BY-SA 2.0"
+   }
+  },
+  {
+   "big": "6,000",
+   "head": "SEATS AT THE USUAL HOME GROUND",
+   "body": "Most home matches are played at the small Estadi Johan Cruyff. Camp Nou is only for the very big nights."
+  },
+  {
+   "big": "4",
+   "head": "CHAMPIONS LEAGUE TITLES",
+   "body": "Barça won the Women's Champions League in 2021, 2023, 2024 and 2026."
+  }
+ ],
+ "question": "Have you ever been to a women's football match?",
+ "music": "jonasblakewood-rock-strings-619937.mp3",
+ "sources": [
+  "https://www.guinnessworldrecords.com/world-records/702274-largest-attendance-at-a-womens-football-soccer-match",
+  "https://www.fcbarcelona.com/en/news/2585994/camp-nou-does-it-again-and-beats-the-world-record-for-attendance-with-91648-fans",
+  "https://global.espn.com/football/story/_/id/37627767/barcelona-women-set-all-attendance-record-uwcl-win-wolfsburg",
+  "https://en.wikipedia.org/wiki/FC_Barcelona_Femen%C3%AD",
+  "https://www.enciclopedia.cat/gran-enciclopedia-catalana/futbol-club-barcelona-femeni"
+ ]
+}

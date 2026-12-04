@@ -1,0 +1,89 @@
+{
+ "slug": "fc-united-of-manchester",
+ "name": "FC United of Manchester",
+ "short": "FC UNITED",
+ "city": "Manchester",
+ "country": "ENGLAND",
+ "flag_file": "Flag_of_England.svg",
+ "colours": [
+  [
+   200,
+   16,
+   46
+  ],
+  [
+   20,
+   20,
+   20
+  ]
+ ],
+ "accent": [
+  230,
+  40,
+  60
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Broadhurst Park – Main Stand.JPG",
+  "credit": "Photo: Delusion23 / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "hook": [
+  "THE FANS",
+  "STARTED",
+  "*THEIR OWN CLUB"
+ ],
+ "story": {
+  "head": "BORN FROM A PROTEST",
+  "body": "In 2005 Malcolm Glazer took over Manchester United. Supporters who opposed the takeover founded a new club of their own, owned and run by its members."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "2005"
+  ],
+  [
+   "CITY",
+   "Manchester (Moston), England"
+  ],
+  [
+   "COLOURS",
+   "Red, white and black"
+  ],
+  [
+   "LEAGUE",
+   "NPL Premier Division (7th tier)"
+  ],
+  [
+   "GROUND",
+   "Broadhurst Park (4,400)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "£6.3M",
+   "head": "A STADIUM THE FANS HELPED BUILD",
+   "body": "Broadhurst Park cost about £6.3 million. Fans raised nearly half of it through community shares and fundraising."
+  },
+  {
+   "big": "BENFICA",
+   "head": "THE OPENING GUEST",
+   "body": "The ground opened on 29 May 2015 with a sold-out friendly against a young Benfica side."
+  },
+  {
+   "big": "VOTE",
+   "head": "THE MEMBERS DECIDE",
+   "body": "Even the shirt is a members' decision: the 2026–27 home kit was chosen by hundreds of co-owners at the club's AGM."
+  }
+ ],
+ "question": "Would you start a new club if you didn't like your club's owner?",
+ "music": "jonasblakewood-rock-rock-music-619936.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/F.C._United_of_Manchester",
+  "https://fc-utd.co.uk/news-story/who-are-fc-united-five-things-to-know",
+  "https://fc-utd.co.uk/news-story/we-are-20",
+  "https://www.thenationalnews.com/sport/remember-fc-united-of-manchester-turns-out-man-united-fans-breakaway-project-looking-like-a-real-club-1.123385",
+  "https://www.thenpl.co.uk/archive8876-club-info/631179",
+  "https://www.footyheadlines.com/2026/04/new-fc-united-of-manchester-26-27-home-kit.html"
+ ],
+ "notes": "Replaces Hashtag United (betting-group kit sponsor LiveScore from 2026-27)."
+}

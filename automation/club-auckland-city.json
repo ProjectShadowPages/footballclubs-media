@@ -1,0 +1,87 @@
+{
+ "slug": "auckland-city",
+ "name": "Auckland City FC",
+ "short": "AUCKLAND CITY",
+ "city": "Auckland",
+ "country": "NEW ZEALAND",
+ "flag_file": "Flag_of_New_Zealand.svg",
+ "colours": [
+  [
+   0,
+   70,
+   160
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "accent": [
+  80,
+  150,
+  230
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Kiwitea Street (Freyberg Field).jpg",
+  "credit": "Photo: 12chris21 / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "hook": [
+  "AMATEURS",
+  "DREW WITH",
+  "*BOCA JUNIORS"
+ ],
+ "story": {
+  "head": "DAY JOBS AND A WORLD CUP",
+  "body": "At the 2025 Club World Cup, Auckland City's players had to take leave from their jobs as teachers, sales reps and warehouse workers. After two heavy defeats, they drew 1–1 with Boca Juniors."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "2004"
+  ],
+  [
+   "CITY",
+   "Auckland, New Zealand"
+  ],
+  [
+   "COLOURS",
+   "Blue and white"
+  ],
+  [
+   "LEAGUE",
+   "New Zealand National League"
+  ],
+  [
+   "GROUND",
+   "Kiwitea Street"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "NZ$150",
+   "head": "A WEEK, AT MOST",
+   "body": "The players don't get a salary. They can receive a small weekly allowance for costs like boots and petrol."
+  },
+  {
+   "big": "12",
+   "head": "CLUB WORLD CUPS",
+   "body": "2025 was Auckland City's 12th Club World Cup, thanks to their many titles in the Oceania Champions League."
+  },
+  {
+   "big": "10–0",
+   "head": "THE DAY THEY MET BAYERN",
+   "body": "Their first match in 2025 ended 10–0 for Bayern Munich, a Club World Cup record. They kept playing anyway."
+  }
+ ],
+ "question": "Would you take unpaid leave to play against Bayern?",
+ "music": "jonasblakewood-action-rock-rock-music-626831.mp3",
+ "sources": [
+  "https://frontofficesports.com/article/day-jobs-weekly-stipends-behind-the-club-world-cups-only-amateur-team/",
+  "https://global.espn.com/football/story/_/id/45515072/meet-auckland-city-club-world-cups-only-amateur-team",
+  "https://www.flashscore.com/news/football-fifa-club-world-cup-auckland-city-s-amateur-players-take-unpaid-leave-for-club-world-cup-journey/lYCspYfB/",
+  "https://boardroom.tv/auckland-city-fc-fifa-world-cup-2025/"
+ ],
+ "notes": "Replaces Detroit City FC (casino sleeve sponsor). Sponsor check for Auckland City pending in second check round."
+}

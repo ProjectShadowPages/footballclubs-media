@@ -1,0 +1,81 @@
+{
+ "slug": "fc-vaduz",
+ "name": "FC Vaduz",
+ "short": "FC VADUZ",
+ "city": "Vaduz",
+ "country": "LIECHTENSTEIN",
+ "flag_file": "Flag_of_Liechtenstein.svg",
+ "colours": [
+  [
+   0,
+   43,
+   127
+  ],
+  [
+   206,
+   17,
+   38
+  ]
+ ],
+ "accent": [
+  230,
+  50,
+  60
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Rheinpark Stadium aerial view.jpg",
+  "credit": "Photo: Andrei Anghelov / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "hook": [
+  "THIS CLUB PLAYS",
+  "IN ANOTHER",
+  "*COUNTRY'S LEAGUE"
+ ],
+ "story": {
+  "head": "LIECHTENSTEIN HAS NO LEAGUE",
+  "body": "The small country has no national league of its own. So FC Vaduz plays in the Swiss league system, as a guest. It cannot play in the Swiss Cup."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "1932"
+  ],
+  [
+   "CITY",
+   "Vaduz, Liechtenstein"
+  ],
+  [
+   "LEAGUE",
+   "Swiss Super League (guest club)"
+  ],
+  [
+   "STADIUM",
+   "Rheinpark Stadion (national stadium)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "CUP",
+   "head": "THE ONLY WAY INTO EUROPE",
+   "body": "Vaduz reaches European competitions through the Liechtenstein Cup, which it has won more than 50 times."
+  },
+  {
+   "big": "2022",
+   "head": "A FIRST FOR LIECHTENSTEIN",
+   "body": "After beating Rapid Wien, Vaduz became the first club from Liechtenstein to reach a European group stage."
+  },
+  {
+   "big": "CASTLE",
+   "head": "A VIEW YOU WON'T FIND ELSEWHERE",
+   "body": "The stadium lies on the Rhine, right next to the Swiss border. Above the stands you can see Vaduz Castle."
+  }
+ ],
+ "question": "Should small countries play in their neighbours' leagues?",
+ "music": "jonasblakewood-rock-rock-music-619936.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/FC_Vaduz",
+  "https://www.thescore.com/news/2459131",
+  "https://worldsoccertalk.com/2022/09/18/how-fc-vaduz-a-second-division-club-qualified-for-europe"
+ ]
+}

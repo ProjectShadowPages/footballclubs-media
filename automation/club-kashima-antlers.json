@@ -1,0 +1,89 @@
+{
+ "slug": "kashima-antlers",
+ "name": "Kashima Antlers",
+ "short": "KASHIMA ANTLERS",
+ "city": "Kashima",
+ "country": "JAPAN",
+ "flag_file": "Flag_of_Japan.svg",
+ "colours": [
+  [
+   176,
+   20,
+   40
+  ],
+  [
+   20,
+   30,
+   70
+  ]
+ ],
+ "accent": [
+  220,
+  40,
+  60
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Kashima Soccer Stadium Interior View.jpg",
+  "credit": "Photo: KENNPEZU / Wikimedia Commons, CC0"
+ },
+ "hook": [
+  "A WORLD STAR",
+  "JOINED A",
+  "*FACTORY TEAM"
+ ],
+ "story": {
+  "head": "ZICO SAID YES",
+  "body": "Around 1991 the works team of Sumitomo Metal played in Japan's second division, in a small town. It signed Brazilian legend Zico, who had already retired, and became one of the founding clubs of the J.League."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "1947, as Sumitomo Metal FC"
+  ],
+  [
+   "CITY",
+   "Kashima, Ibaraki, Japan"
+  ],
+  [
+   "COLOURS",
+   "Deep red and navy"
+  ],
+  [
+   "LEAGUE",
+   "J1 League (top tier)"
+  ],
+  [
+   "STADIUM",
+   "Kashima Soccer Stadium (40,728)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "DEER",
+   "head": "WHY “ANTLERS”",
+   "body": "Kashima means “deer island”. The nearby Kashima Shrine has kept deer for more than 1,300 years."
+  },
+  {
+   "big": "66,000",
+   "head": "PEOPLE LIVE IN KASHIMA",
+   "body": "Because the town is so small, the club shares its home with four neighbouring cities.",
+   "photo": {
+    "file": "Kashima Soccer Stadium 1.jpg",
+    "credit": "Photo: TAKA@P.P.R.S / Wikimedia Commons, CC BY-SA 2.0"
+   }
+  },
+  {
+   "big": "1993",
+   "head": "FIRST STAGE WINNERS OF THE J.LEAGUE",
+   "body": "In the very first professional season, Kashima won the first stage. Since then no Japanese club has won more trophies."
+  }
+ ],
+ "question": "Would you leave retirement for a club in a small town?",
+ "music": "jonasblakewood-rock-rock-music-611689.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kashima_Antlers",
+  "https://www.nippon.com/en/articles/-/16141",
+  "https://www.nipponsteel.com/en/factbook/2023/18-02.html"
+ ]
+}

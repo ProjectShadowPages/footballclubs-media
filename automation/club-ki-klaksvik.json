@@ -1,0 +1,86 @@
+{
+ "slug": "ki-klaksvik",
+ "name": "KÍ Klaksvík",
+ "short": "KÍ KLAKSVÍK",
+ "city": "Klaksvík",
+ "country": "FAROE ISLANDS",
+ "flag_file": "Flag_of_the_Faroe_Islands.svg",
+ "colours": [
+  [
+   0,
+   85,
+   164
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "accent": [
+  80,
+  160,
+  230
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Klaksvík from Klakkur.jpg",
+  "credit": "Photo: Ekrem Canli / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "hook": [
+  "A TOWN OF 5,000",
+  "SHOCKED",
+  "*EUROPE"
+ ],
+ "story": {
+  "head": "THE SUMMER OF 2023",
+  "body": "KÍ won 3–0 away at Hungarian champions Ferencváros, then knocked out Sweden's Häcken on penalties. They became the first Faroese club ever to reach the group stage of a European competition."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "1904"
+  ],
+  [
+   "TOWN",
+   "Klaksvík, Faroe Islands"
+  ],
+  [
+   "COLOURS",
+   "Blue and white"
+  ],
+  [
+   "LEAGUE",
+   "Faroese Premier League (top tier)"
+  ],
+  [
+   "GROUND",
+   "Við Djúpumýrar"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1942",
+   "head": "THE VERY FIRST FAROESE CHAMPIONS",
+   "body": "KÍ won the first ever Faroese championship, in 1942."
+  },
+  {
+   "big": "3–0",
+   "head": "THEIR FIRST WIN IN THE GROUP STAGE",
+   "body": "In October 2023 KÍ beat Slovenia's Olimpija Ljubljana 3–0 in Tórshavn."
+  },
+  {
+   "big": "122 YEARS",
+   "head": "ON THE SAME GROUND",
+   "body": "Við Djúpumýrar, in the middle of the town, has been KÍ's home since 1904."
+  }
+ ],
+ "question": "Can a small town beat the big clubs of Europe?",
+ "music": "jonasblakewood-rock-music-619935.mp3",
+ "sources": [
+  "https://www.uefa.com/uefaeuropaconferenceleague/news/0284-18c960573a6a-420228626367-1000--meet-faroese-pioneers-ki/",
+  "https://news.rthk.hk/rthk/en/component/k2/1711852-20230803.htm",
+  "https://stadiumdb.com/news/2023/08/faroe_islands_european_football_coming_soon_between_hills_and_bays",
+  "https://en.wikipedia.org/wiki/K%C3%8D"
+ ]
+}
