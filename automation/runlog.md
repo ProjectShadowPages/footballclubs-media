@@ -10,3 +10,8 @@
 - Times ~16:30 / 18:00 / 19:00 / 20:00 / 21:00, day offsets [4,-6,9,-3,11,-7,2] min. Payloads built with make_calls.py from texts-week2.md.
 - Excluded after checks: Celtic (betting shirt sponsor), Hashtag United (betting-group kit sponsor 2026-27), Detroit City FC (casino sleeve sponsor).
 - Three independent check rounds before scheduling.
+
+## 06.12.2026 – visual variety
+- New variety.py: per item background (blur / split / panel), alignment, header side, slide order, fact order, pace, camera motion, transitions, story label, tagline, music start. Styles rotate in schedule order (tools/assign_styles.py), written as "style" into each JSON.
+- Photo strips cropped from the upper part with zoom so foreground spectators are cut (Boca 1953 photo).
+- All 14 Shorts of weeks 1–2 re-rendered as *-short-v3.mp4; the 14 YouTube posts in Metricool now use them (Bluesky/Pinterest videos and images unchanged).
