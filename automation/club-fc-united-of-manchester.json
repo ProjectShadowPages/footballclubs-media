@@ -85,5 +85,23 @@
   "https://www.thenpl.co.uk/archive8876-club-info/631179",
   "https://www.footyheadlines.com/2026/04/new-fc-united-of-manchester-26-27-home-kit.html"
  ],
- "notes": "Replaces Hashtag United (betting-group kit sponsor LiveScore from 2026-27)."
+ "notes": "Replaces Hashtag United (betting-group kit sponsor LiveScore from 2026-27).",
+ "style": {
+  "bg": "panel",
+  "align": "left",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.46,
+  "pace": 0.92,
+  "big_first": false,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1077
+ }
 }

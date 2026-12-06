@@ -89,5 +89,23 @@
  },
  "notes": [
   "Teams (men, women, seniors): stated by Lars 04.12.2026; no web source found"
- ]
+ ],
+ "style": {
+  "bg": "panel",
+  "align": "center",
+  "header": "logo-left",
+  "order": "profile-first",
+  "motion": "panr",
+  "hook_y": 0.46,
+  "pace": 1.0,
+  "big_first": false,
+  "trans": [
+   "smoothup",
+   "fadeblack",
+   "wipeleft"
+  ],
+  "nfacts": 5,
+  "fact_order": "middle-first",
+  "seed": 1035
+ }
 }

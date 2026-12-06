@@ -91,5 +91,23 @@
  "story": {
   "head": "CAROLS IN A FOOTBALL STADIUM",
   "body": "It began in 2003, when 89 Union fans met in their stadium to sing Christmas carols together. In 2013, 27,500 people came."
+ },
+ "style": {
+  "bg": "blur",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.4,
+  "pace": 1.0,
+  "big_first": true,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 4,
+  "fact_order": "as-is",
+  "seed": 1000
  }
 }

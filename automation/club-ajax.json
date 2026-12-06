@@ -83,5 +83,23 @@
   "https://footballshirtculture.com/crests/classic-ajax-logo-makes-a-permanent-comeback.html",
   "https://en.wikipedia.org/wiki/AFC_Ajax"
  ],
- "notes": "Some sources date the 11-line crest to 1991. Celtic was replaced by Ajax because Celtic's shirt sponsor is a betting firm."
+ "notes": "Some sources date the 11-line crest to 1991. Celtic was replaced by Ajax because Celtic's shirt sponsor is a betting firm.",
+ "style": {
+  "bg": "split",
+  "align": "left",
+  "header": "logo-left",
+  "order": "facts-first",
+  "motion": "out",
+  "hook_y": 0.5,
+  "pace": 1.0,
+  "big_first": false,
+  "trans": [
+   "circleopen",
+   "fade",
+   "slideup"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1070
+ }
 }

@@ -92,5 +92,23 @@
  "story": {
   "head": "FORCED OUT IN 2018",
   "body": "In March 2018, the ground's owner, a property developer, forced the club out of Champion Hill. Dulwich played elsewhere and returned that December."
+ },
+ "style": {
+  "bg": "blur",
+  "align": "left",
+  "header": "logo-left",
+  "order": "facts-first",
+  "motion": "out",
+  "hook_y": 0.4,
+  "pace": 0.92,
+  "big_first": true,
+  "trans": [
+   "circleopen",
+   "fade",
+   "slideup"
+  ],
+  "nfacts": 4,
+  "fact_order": "as-is",
+  "seed": 1042
  }
 }

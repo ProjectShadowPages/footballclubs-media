@@ -72,10 +72,28 @@
   }
  ],
  "question": "Should small countries play in their neighbours' leagues?",
- "music": "jonasblakewood-rock-rock-music-619936.mp3",
+ "music": "the_mountain-rock-rock-music-576586.mp3",
  "sources": [
   "https://en.wikipedia.org/wiki/FC_Vaduz",
   "https://www.thescore.com/news/2459131",
   "https://worldsoccertalk.com/2022/09/18/how-fc-vaduz-a-second-division-club-qualified-for-europe"
- ]
+ ],
+ "style": {
+  "bg": "split",
+  "align": "center",
+  "header": "logo-left",
+  "order": "profile-first",
+  "motion": "panr",
+  "hook_y": 0.5,
+  "pace": 0.96,
+  "big_first": true,
+  "trans": [
+   "smoothup",
+   "fadeblack",
+   "wipeleft"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 4242
+ }
 }

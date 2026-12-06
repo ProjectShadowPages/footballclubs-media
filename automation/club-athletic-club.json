@@ -83,5 +83,23 @@
  "story": {
   "head": "THE BASQUE RULE",
   "body": "Athletic signs only players born or trained in the greater Basque Country. Even so, only Athletic, Real Madrid and Barcelona have never been relegated from La Liga."
+ },
+ "style": {
+  "bg": "blur",
+  "align": "left",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.4,
+  "pace": 0.96,
+  "big_first": false,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1021
  }
 }

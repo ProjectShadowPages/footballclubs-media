@@ -87,5 +87,23 @@
   "https://global.espn.com/football/story/_/id/37627767/barcelona-women-set-all-attendance-record-uwcl-win-wolfsburg",
   "https://en.wikipedia.org/wiki/FC_Barcelona_Femen%C3%AD",
   "https://www.enciclopedia.cat/gran-enciclopedia-catalana/futbol-club-barcelona-femeni"
- ]
+ ],
+ "style": {
+  "bg": "split",
+  "align": "left",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.5,
+  "pace": 1.08,
+  "big_first": true,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1049
+ }
 }

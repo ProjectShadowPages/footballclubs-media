@@ -1,0 +1,86 @@
+{
+ "slug": "hashtag-united",
+ "name": "Hashtag United",
+ "short": "HASHTAG UNITED",
+ "city": "Essex",
+ "country": "ENGLAND",
+ "flag_file": "Flag_of_England.svg",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ],
+  [
+   30,
+   60,
+   150
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Lewes 2 Hashtag Utd 1 20 04 2024-241.jpg",
+  "credit": "Photo: James Boyes / Wikimedia Commons, CC BY 2.0"
+ },
+ "hook": [
+  "THIS CLUB",
+  "STARTED AS",
+  "*A YOUTUBE CHANNEL"
+ ],
+ "story": {
+  "head": "FROM VIDEOS TO A REAL LEAGUE",
+  "body": "In 2016 YouTuber Spencer Owen filmed matches with his friends and posted them online. In 2018 the team joined the English league system, near the very bottom."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "March 2016"
+  ],
+  [
+   "AREA",
+   "Essex, England"
+  ],
+  [
+   "COLOURS",
+   "Yellow and blue"
+  ],
+  [
+   "LEAGUE",
+   "Isthmian League North Division (8th tier)"
+  ],
+  [
+   "GROUND",
+   "Oakside Stadium, Barkingside"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "100,000",
+   "head": "FOLLOWERS IN THE FIRST YEAR",
+   "body": "By September 2016, the team already had more than 100,000 followers on Instagram."
+  },
+  {
+   "big": "WOMEN",
+   "head": "SAVING ANOTHER CLUB",
+   "body": "A women's club that was close to folding joined forces with Hashtag and became Hashtag United Women."
+  },
+  {
+   "big": "LIVE",
+   "head": "EVERY MATCH ON YOUTUBE",
+   "body": "The club shows its games on its own YouTube channel. Many of its fans live outside the UK."
+  }
+ ],
+ "question": "Would you follow a club you found on YouTube?",
+ "music": "bombinsound-football-football-soccer-game-music-490558.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hashtag_United_F.C.",
+  "https://www.vice.com/en/article/hashtag-united-fc-football/",
+  "https://uk.sports.yahoo.com/news/hours-folding-afc-basildon-became-125019042.html",
+  "https://medium.com/sportsraid/how-a-social-media-influencer-built-a-professional-soccer-club-41ef49cd944a"
+ ]
+}

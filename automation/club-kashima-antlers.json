@@ -85,5 +85,23 @@
   "https://en.wikipedia.org/wiki/Kashima_Antlers",
   "https://www.nippon.com/en/articles/-/16141",
   "https://www.nipponsteel.com/en/factbook/2023/18-02.html"
- ]
+ ],
+ "style": {
+  "bg": "panel",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.46,
+  "pace": 0.96,
+  "big_first": true,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1056
+ }
 }

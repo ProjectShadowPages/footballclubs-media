@@ -84,5 +84,23 @@
  "story": {
   "head": "A NAME FROM THE USA",
   "body": "Founder Kaizer Motaung had played for the Atlanta Chiefs in the USA. When he founded his own club in Soweto in 1970, he combined his first name with theirs."
+ },
+ "style": {
+  "bg": "split",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.5,
+  "pace": 1.04,
+  "big_first": false,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1028
  }
 }

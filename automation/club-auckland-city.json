@@ -83,5 +83,23 @@
   "https://www.flashscore.com/news/football-fifa-club-world-cup-auckland-city-s-amateur-players-take-unpaid-leave-for-club-world-cup-journey/lYCspYfB/",
   "https://boardroom.tv/auckland-city-fc-fifa-world-cup-2025/"
  ],
- "notes": "Replaces Detroit City FC (casino sleeve sponsor). Sponsor check for Auckland City pending in second check round."
+ "notes": "Replaces Detroit City FC (casino sleeve sponsor). Sponsor check for Auckland City pending in second check round.",
+ "style": {
+  "bg": "blur",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.4,
+  "pace": 1.08,
+  "big_first": true,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1084
+ }
 }

@@ -1,0 +1,90 @@
+{
+ "slug": "detroit-city-fc",
+ "name": "Detroit City FC",
+ "short": "DETROIT CITY FC",
+ "city": "Detroit",
+ "country": "USA",
+ "flag_file": "Flag_of_the_United_States.svg",
+ "colours": [
+  [
+   140,
+   20,
+   30
+  ],
+  [
+   215,
+   170,
+   60
+  ]
+ ],
+ "accent": [
+  215,
+  170,
+  60
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Detroit City FC v. San Antonio FC 2023 11 (Keyworth Stadium).jpg",
+  "credit": "Photo: Michael Barera / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "hook": [
+  "THE FANS",
+  "PAID TO FIX",
+  "*THEIR STADIUM"
+ ],
+ "story": {
+  "head": "A STADIUM SAVED BY ITS FANS",
+  "body": "In 2016 hundreds of supporters invested $741,250 to restore the old Keyworth Stadium in Hamtramck. It was the biggest community investment campaign Michigan had ever seen."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "2012"
+  ],
+  [
+   "CITY",
+   "Detroit, Michigan, USA"
+  ],
+  [
+   "NICKNAME",
+   "Le Rouge"
+  ],
+  [
+   "LEAGUE",
+   "USL Championship (second tier)"
+  ],
+  [
+   "STADIUM",
+   "Keyworth Stadium, Hamtramck"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "5 DAYS",
+   "head": "OVER ONE MILLION DOLLARS",
+   "body": "In a later campaign, more than 2,000 supporters pledged over $1 million in just five days."
+  },
+  {
+   "big": "MARCH",
+   "head": "THE WALK TO THE GROUND",
+   "body": "Before home games, the Northern Guard Supporters march through the streets of Hamtramck to the stadium, flags waving."
+  },
+  {
+   "big": "CLUB",
+   "head": "“CLUB > LEAGUE”",
+   "body": "A banner at Keyworth says it all: for these fans, their own club comes before any big league.",
+   "photo": {
+    "file": "Detroit City FC v. San Antonio FC 2023 01 (kick-off).jpg",
+    "credit": "Photo: Michael Barera / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  }
+ ],
+ "question": "Would you invest in your local club?",
+ "music": "jonasblakewood-action-rock-rock-music-626831.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Detroit_City_FC",
+  "https://lastwordonsports.com/2016/05/21/228269/",
+  "https://www.si.com/soccer/2021/09/17/hidden-gems-detroit-city-fc-keyworth-stadium",
+  "https://bbc.in/3bYgQby"
+ ]
+}
