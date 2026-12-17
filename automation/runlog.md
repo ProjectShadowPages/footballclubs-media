@@ -24,3 +24,4 @@
 - Excluded after sponsor checks: Mohun Bagan (1XBAT, 1xBet surrogate), Independiente del Valle (1xBet), Seattle Sounders (casino sleeve). OL Lyonnes skipped (OL men's Winamax, women's kit unclear). No South American club this week (all checked candidates had betting sponsors or unclear status).
 - Independent check (sub-agent): no replacement needed, no betting sponsors. Fixes applied: Bodø/Glimt 5 titles since 2020 (also won 2026), Sheffield FC "recognised by FIFA as the oldest club still playing football", Wrexham "regarded as the oldest club in Wales". Credits of KC/Pohang/Wrexham photos verified via Commons API in this run.
 - Commons API was rate-limited (429) several times; GitHub Pages URL not reachable from this sandbox, but Metricool imported all media without errors.
+- 17.12.2026 (Lars): alt texts added to the 28 Bluesky/Pinterest posts of 21.–27.12. via updateScheduledPost; Metricool also accepts alt text on video posts. All 35 still PENDING.

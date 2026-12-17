@@ -70,21 +70,21 @@ PREFIX = 'club-'; EXTRA = ''; FALLBACK = {}
 def _item(slug): return json.load(open(f"{PREFIX}{slug}.json", encoding="utf-8"))
 def _country(d):
     c = d["country"]; return c.title() if c.isupper() and len(c) > 3 else c
-def _hook(d):
-    h = " ".join(x.lstrip("*") for x in d["hook"]).lower(); return h[0].upper() + h[1:]
+# headlines come from the Pinterest titles (correct capitalisation of names), not from the upper-case hook
+PIN = {(c["slug"], c["kind"]): c["info"]["pinterestData"]["pinTitle"] for c in calls if c["kind"] in ("pi", "pv")}
 def _photo(d):
     a = (d.get("cover") or {}).get("alt") or FALLBACK.get(d["slug"])
     if not a: raise SystemExit(f'cover.alt missing in {PREFIX}{d["slug"]}.json: add one sentence describing the photo')
     return a.rstrip(".")
 def alts(slug):
     d = _item(slug)
-    return [f"Cover slide for {d['name']}, {_country(d)}: photo of {_photo(d)}. Headline: {_hook(d)}.{EXTRA}",
+    return [f"Cover slide: {PIN[(slug, 'pi')]}. Photo of {_photo(d)}.{EXTRA}",
             f"Story slide: {d['story']['head']}. {d['story']['body']}",
             f"Profile of {d['name']}: " + "; ".join(f"{k.capitalize()}: {v}" for k, v in d["profile"]) + ".",
             f"End slide: {d['question']}{EXTRA}"]
 def video_alt(slug):
     d = _item(slug)
-    return [f"Short video about {d['name']}, {_country(d)}: {_hook(d)}. Text slides with the story and facts over a photo of {_photo(d)}.{EXTRA}"]
+    return [f"Short video: {PIN[(slug, 'pv')]}. Text slides with the story and facts about {d['name']}, {_country(d)}, over a photo of {_photo(d)}.{EXTRA}"]
 for c in calls:
     k = c["kind"]
     if k == "bi": c["info"]["mediaAltText"] = alts(c["slug"])
