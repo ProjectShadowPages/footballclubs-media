@@ -62,3 +62,33 @@ json.dump(calls, open(out, "w"), ensure_ascii=False, indent=1)
 for c in calls:
     t = c["info"]["text"]
     print(c["date"], c["kind"], c["slug"], len(t), (c["info"].get("youtubeData") or c["info"].get("pinterestData") or {}).get("title") or (c["info"].get("pinterestData") or {}).get("pinTitle", ""))
+
+PREFIX = 'club-'; EXTRA = ''; FALLBACK = {}
+# --- Alt texts (Lars 17.12.2026): Bluesky image post (4 slides), Pinterest image pin (slide 1),
+# Bluesky video and Pinterest video (1 text each). Source: "cover"."alt" in the item JSON
+# (one plain sentence describing what the photo shows, no credit). YouTube has no alt text.
+def _item(slug): return json.load(open(f"{PREFIX}{slug}.json", encoding="utf-8"))
+def _country(d):
+    c = d["country"]; return c.title() if c.isupper() and len(c) > 3 else c
+def _hook(d):
+    h = " ".join(x.lstrip("*") for x in d["hook"]).lower(); return h[0].upper() + h[1:]
+def _photo(d):
+    a = (d.get("cover") or {}).get("alt") or FALLBACK.get(d["slug"])
+    if not a: raise SystemExit(f'cover.alt missing in {PREFIX}{d["slug"]}.json: add one sentence describing the photo')
+    return a.rstrip(".")
+def alts(slug):
+    d = _item(slug)
+    return [f"Cover slide for {d['name']}, {_country(d)}: photo of {_photo(d)}. Headline: {_hook(d)}.{EXTRA}",
+            f"Story slide: {d['story']['head']}. {d['story']['body']}",
+            f"Profile of {d['name']}: " + "; ".join(f"{k.capitalize()}: {v}" for k, v in d["profile"]) + ".",
+            f"End slide: {d['question']}{EXTRA}"]
+def video_alt(slug):
+    d = _item(slug)
+    return [f"Short video about {d['name']}, {_country(d)}: {_hook(d)}. Text slides with the story and facts over a photo of {_photo(d)}.{EXTRA}"]
+for c in calls:
+    k = c["kind"]
+    if k == "bi": c["info"]["mediaAltText"] = alts(c["slug"])
+    elif k == "pi": c["info"]["mediaAltText"] = alts(c["slug"])[:1]
+    elif k in ("bv", "pv"): c["info"]["mediaAltText"] = video_alt(c["slug"])
+json.dump(calls, open(out, "w"), ensure_ascii=False, indent=1)
+print("alt texts:", sum(1 for c in calls if c["info"]["mediaAltText"]), "of", len(calls), "posts (YouTube has none)")
