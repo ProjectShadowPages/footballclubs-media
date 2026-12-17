@@ -1,0 +1,106 @@
+{
+ "slug": "bodo-glimt",
+ "name": "FK Bodø/Glimt",
+ "short": "BODØ/GLIMT",
+ "city": "Bodø",
+ "country": "NORWAY",
+ "flag_file": "Flag_of_Norway.svg",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ],
+  [
+   20,
+   20,
+   20
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Aspmyra stadion.jpg",
+  "credit": "Photo: Røed / Wikimedia Commons, CC BY-SA 2.5"
+ },
+ "hook": [
+  "A SMALL TOWN",
+  "IN THE ARCTIC",
+  "*BEAT MAN CITY"
+ ],
+ "story": {
+  "head": "SHOCK IN THE ARCTIC",
+  "body": "Bodø lies just north of the Arctic Circle and has around 55,000 people. On 20 January 2026, its club beat Manchester City 3–1 in the Champions League."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "1916"
+  ],
+  [
+   "CITY",
+   "Bodø, Norway"
+  ],
+  [
+   "COLOURS",
+   "Yellow"
+  ],
+  [
+   "LEAGUE",
+   "Eliteserien"
+  ],
+  [
+   "GROUND",
+   "Aspmyra Stadion (8,270)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "5",
+   "head": "LEAGUE TITLES SINCE 2020",
+   "body": "Bodø/Glimt had never been Norwegian champions before 2020. Since then they have won the title in 2020, 2021, 2023, 2024 and 2026."
+  },
+  {
+   "big": "6–1",
+   "head": "THE NIGHT AGAINST ROMA",
+   "body": "In October 2021 they beat José Mourinho's Roma 6–1 at home in the Europa Conference League."
+  },
+  {
+   "big": "SEMI",
+   "head": "A FIRST FOR NORWAY",
+   "body": "In 2025 they became the first Norwegian men's club to reach a European semi-final, in the Europa League."
+  }
+ ],
+ "question": "Which small club would you love to see beat a giant?",
+ "music": "own-05-upbeat.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/FK_Bod%C3%B8/Glimt",
+  "https://www.rte.ie/sport/soccer/2026/0120/1554119-shock-in-the-arctic-as-bodo-glimt-outclass-man-city",
+  "https://www.irishtimes.com/sport/soccer/2026/01/20/bodoglimt-give-manchester-city-one-hell-of-a-champions-league-beating/",
+  "https://gulfnews.com/sport/football/how-bodo-glimt-from-a-town-of-55000-embarrassed-pep-guardiolas-man-city-1.500415253",
+  "https://en.wikipedia.org/wiki/2026_FK_Bod%C3%B8/Glimt_season"
+ ],
+ "notes": "Sponsor check 17.12.2026: 2026 kit Puma, shirt sponsor SpareBank 1 (bank). No betting sponsor found.",
+ "style": {
+  "bg": "blur",
+  "align": "left",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.4,
+  "pace": 1.0,
+  "big_first": false,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1105
+ }
+}

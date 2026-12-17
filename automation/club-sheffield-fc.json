@@ -1,0 +1,101 @@
+{
+ "slug": "sheffield-fc",
+ "name": "Sheffield FC",
+ "short": "SHEFFIELD FC",
+ "city": "Sheffield",
+ "country": "ENGLAND",
+ "flag_file": "Flag_of_England.svg",
+ "colours": [
+  [
+   200,
+   16,
+   46
+  ],
+  [
+   20,
+   20,
+   20
+  ]
+ ],
+ "accent": [
+  230,
+  50,
+  60
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Sheffield F.C. - The Coach and Horses ground - geograph.org.uk - 2896162.jpg",
+  "credit": "Photo: Neil Theasby / Wikimedia Commons, CC BY-SA 2.0"
+ },
+ "hook": [
+  "THE WORLD'S",
+  "OLDEST",
+  "*FOOTBALL CLUB"
+ ],
+ "story": {
+  "head": "FOUNDED IN 1857",
+  "body": "Sheffield FC was founded on 24 October 1857 by Nathaniel Creswick and William Prest. FIFA recognises it as the oldest club in the world still playing football."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "1857"
+  ],
+  [
+   "CITY",
+   "Sheffield, England"
+  ],
+  [
+   "LEAGUE",
+   "Non-league football"
+  ],
+  [
+   "GROUND",
+   "Home of Football Stadium, Dronfield"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1859",
+   "head": "THEIR OWN RULEBOOK",
+   "body": "The club published the 'Sheffield Rules' in 1859, four years before the Football Association was formed. Many of them later influenced the FA's laws."
+  },
+  {
+   "big": "1860",
+   "head": "THE OLDEST DERBY",
+   "body": "Sheffield FC first played neighbours Hallam FC in 1860. The two clubs still meet in the 'Rules derby'."
+  },
+  {
+   "big": "2004",
+   "head": "AN HONOUR SHARED WITH REAL MADRID",
+   "body": "In 2004 FIFA gave Sheffield FC its Order of Merit. Real Madrid is the only other club to have received it."
+  }
+ ],
+ "question": "Which club in your town is the oldest?",
+ "music": "own-06-piano.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sheffield_F.C.",
+  "https://www.athletic-club.eus/en/news/2026/03/25/get-to-know-sheffield-fc-the-world-s-oldest-football-club/",
+  "https://www.soccerbible.com/performance/football-apparel/2026/08/the-world-s-first-football-club-has-never-looked-better/",
+  "https://www.si.com/soccer/2017/10/24/worlds-first-and-oldest-football-club-sheffield-fc-celebrates-160th-birthday"
+ ],
+ "notes": "Sponsor check 17.12.2026: 2026-27 kit adidas, men's front sponsor Meadowhall (shopping centre), women's front Melanie C. No betting sponsor found. League level left generic (sources disagree / promotion possible).",
+ "style": {
+  "bg": "panel",
+  "align": "center",
+  "header": "logo-left",
+  "order": "profile-first",
+  "motion": "panr",
+  "hook_y": 0.46,
+  "pace": 1.08,
+  "big_first": false,
+  "trans": [
+   "smoothup",
+   "fadeblack",
+   "wipeleft"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1119
+ }
+}

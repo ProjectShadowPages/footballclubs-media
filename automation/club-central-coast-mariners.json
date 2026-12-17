@@ -1,0 +1,105 @@
+{
+ "slug": "central-coast-mariners",
+ "name": "Central Coast Mariners",
+ "short": "CC MARINERS",
+ "city": "Gosford",
+ "country": "AUSTRALIA",
+ "flag_file": "Flag_of_Australia.svg",
+ "colours": [
+  [
+   255,
+   214,
+   0
+  ],
+  [
+   0,
+   35,
+   90
+  ]
+ ],
+ "accent": [
+  255,
+  214,
+  0
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Centralcoast stadium.jpg",
+  "credit": "Photo: MaximilianJp / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "hook": [
+  "A REGIONAL CLUB",
+  "WON A",
+  "*TREBLE"
+ ],
+ "story": {
+  "head": "THE 2023–24 SEASON",
+  "body": "In 2023–24 the Mariners won the A-League Premiership, the AFC Cup and the A-League Championship. They were the first Australian club to win the AFC Cup."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "2004"
+  ],
+  [
+   "CITY",
+   "Gosford, Australia"
+  ],
+  [
+   "COLOURS",
+   "Yellow and navy"
+  ],
+  [
+   "LEAGUE",
+   "A-League Men"
+  ],
+  [
+   "GROUND",
+   "Central Coast Stadium (20,059)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "84'",
+   "head": "THE GOAL IN OMAN",
+   "body": "Substitute Alou Kuol scored in the 84th minute to beat Lebanon's Al Ahed 1–0 in the AFC Cup final in May 2024."
+  },
+  {
+   "big": "3",
+   "head": "A-LEAGUE CHAMPIONSHIPS",
+   "body": "The Mariners won the Grand Final in 2013, 2023 and 2024."
+  },
+  {
+   "big": "PALMS",
+   "head": "A GROUND BY THE WATER",
+   "body": "Central Coast Stadium sits on the Gosford waterfront. One end has no stand, just palm trees."
+  }
+ ],
+ "question": "Can a club from a smaller city beat the big ones in your country?",
+ "music": "own-05-upbeat.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Central_Coast_Mariners_FC",
+  "https://footballaustralia.com.au/news/football-australia-celebrates-central-coast-mariners-historic-afc-cup-victory",
+  "https://global.espn.com/football/story/_/id/40091050/central-coast-mariners-make-history-kuol-secures-afc-cup",
+  "https://en.wikipedia.org/wiki/Central_Coast_Stadium"
+ ],
+ "notes": "Sponsor check 17.12.2026: front of shirt Polytec (five seasons), kit partner Konqa (2026-27), partners Chemist Outlet, Budget. No betting sponsor found.",
+ "style": {
+  "bg": "panel",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.46,
+  "pace": 1.0,
+  "big_first": true,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1140
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "slug": "al-ahly",
+ "name": "Al Ahly SC",
+ "short": "AL AHLY",
+ "city": "Cairo",
+ "country": "EGYPT",
+ "flag_file": "Flag_of_Egypt.svg",
+ "colours": [
+  [
+   200,
+   16,
+   46
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "accent": [
+  230,
+  50,
+  60
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Cairo International Stadium 2019.jpg",
+  "credit": "Photo: Crosskimo / Wikimedia Commons, public domain"
+ },
+ "hook": [
+  "12 TIMES",
+  "CHAMPIONS",
+  "*OF AFRICA"
+ ],
+ "story": {
+  "head": "AFRICA'S RECORD HOLDERS",
+  "body": "No club has won the CAF Champions League more often than Al Ahly. Their 12th title came in May 2024, with a 1–0 aggregate win over Espérance de Tunis in the final."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "1907"
+  ],
+  [
+   "CITY",
+   "Cairo, Egypt"
+  ],
+  [
+   "COLOURS",
+   "Red and white"
+  ],
+  [
+   "LEAGUE",
+   "Egyptian Premier League"
+  ],
+  [
+   "HOME GROUND",
+   "Cairo International Stadium"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "45",
+   "head": "EGYPTIAN LEAGUE TITLES",
+   "body": "Al Ahly have been champions of Egypt 45 times, most recently in 2024–25."
+  },
+  {
+   "big": "CENTURY",
+   "head": "AFRICA'S CLUB OF THE CENTURY",
+   "body": "CAF, Africa's football confederation, named Al Ahly the African club of the 20th century."
+  },
+  {
+   "big": "4×",
+   "head": "BRONZE AT THE CLUB WORLD CUP",
+   "body": "Al Ahly finished third at the FIFA Club World Cup four times: in the 2006, 2020, 2021 and 2023 editions."
+  }
+ ],
+ "question": "Which club is the biggest in your country?",
+ "music": "own-07-rock.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Al_Ahly_SC",
+  "https://www.cafonline.com/caf-champions-league/news/ahly-crowned-champions-of-africa-for-record-extending-12th-title/",
+  "https://www.africanews.com/amp/2024/05/26/ahly-clinches-historic-12th-african-championship-title",
+  "https://alahlyegypt.com/en/club/news/el-khatib-presents-al-ahly-shirt-to-vodafone-egypt-ceo-at-landmark-partnership-ceremony"
+ ],
+ "notes": "Sponsor check 17.12.2026: principal shirt sponsor Vodafone Egypt (telecom, 4-year deal from July 2026), Haier also on front, kit adidas. No betting sponsor.",
+ "style": {
+  "bg": "panel",
+  "align": "left",
+  "header": "logo-left",
+  "order": "facts-first",
+  "motion": "out",
+  "hook_y": 0.46,
+  "pace": 1.04,
+  "big_first": true,
+  "trans": [
+   "circleopen",
+   "fade",
+   "slideup"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1098
+ }
+}

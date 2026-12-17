@@ -1,0 +1,105 @@
+{
+ "slug": "wrexham",
+ "name": "Wrexham AFC",
+ "short": "WREXHAM",
+ "city": "Wrexham",
+ "country": "WALES",
+ "flag_file": "Flag_of_Wales.svg",
+ "colours": [
+  [
+   200,
+   16,
+   46
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "accent": [
+  230,
+  50,
+  60
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Racecourse Ground, Wrexham (49329447362).jpg",
+  "credit": "Photo: John Lord / Wikimedia Commons, CC BY 2.0"
+ },
+ "hook": [
+  "THREE",
+  "PROMOTIONS",
+  "*IN A ROW"
+ ],
+ "story": {
+  "head": "FROM NON-LEAGUE TO THE CHAMPIONSHIP",
+  "body": "Wrexham went up in 2023, 2024 and 2025, from the National League to the Championship. No club in the top five tiers of English football had ever won three promotions in a row."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "1864"
+  ],
+  [
+   "CITY",
+   "Wrexham, Wales"
+  ],
+  [
+   "COLOURS",
+   "Red and white"
+  ],
+  [
+   "LEAGUE",
+   "EFL Championship"
+  ],
+  [
+   "GROUND",
+   "Racecourse Ground"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1864",
+   "head": "THE OLDEST CLUB IN WALES",
+   "body": "Wrexham was founded in 1864 and is regarded as the oldest football club in Wales."
+  },
+  {
+   "big": "1877",
+   "head": "A HISTORIC GROUND",
+   "body": "The Racecourse Ground hosted Wales' first home international in 1877. No older stadium still hosts international matches."
+  },
+  {
+   "big": "23",
+   "head": "WELSH CUP TITLES",
+   "body": "Wrexham have won the Welsh Cup 23 times, more than any other club."
+  }
+ ],
+ "question": "Which club would you love to see climb the leagues?",
+ "music": "own-07-rock.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Wrexham_A.F.C.",
+  "https://www.skysports.com/football/news/11719/13356121/wrexham-promoted-ryan-reynolds-and-rob-mcelhenney-owned-side-earn-historic-promotion-to-championship",
+  "https://www.cbssports.com/soccer/news/wrexham-promoted-to-championship-ryan-reynolds-club-to-englands-second-tier-after-third-straight-promotion",
+  "https://www.si.com/soccer/wrexham-land-major-shirt-sponsorship-deal-more-changes"
+ ],
+ "notes": "Sponsor check 17.12.2026: 2026-27 front Firefox (Mozilla), sleeve Nex Playground, back RBC, kit Macron. No betting sponsor.",
+ "style": {
+  "bg": "split",
+  "align": "left",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.5,
+  "pace": 1.04,
+  "big_first": true,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1133
+ }
+}

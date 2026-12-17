@@ -1,0 +1,101 @@
+{
+ "slug": "kansas-city-current",
+ "name": "Kansas City Current",
+ "short": "KC CURRENT",
+ "city": "Kansas City",
+ "country": "USA",
+ "flag_file": "Flag_of_the_United_States.svg",
+ "colours": [
+  [
+   0,
+   150,
+   160
+  ],
+  [
+   200,
+   16,
+   46
+  ]
+ ],
+ "accent": [
+  60,
+  200,
+  200
+ ],
+ "logo": null,
+ "cover": {
+  "file": "KC Current Stadium from I-29 (53143499105).jpg",
+  "credit": "Photo: elisfkc2 / Wikimedia Commons, CC BY-SA 2.0"
+ },
+ "hook": [
+  "THE FIRST STADIUM",
+  "BUILT FOR A",
+  "*WOMEN'S TEAM"
+ ],
+ "story": {
+  "head": "A HOME OF THEIR OWN",
+  "body": "In March 2024 the Kansas City Current opened CPKC Stadium, the first stadium built specifically for a professional women's team. It cost about $117 million and was privately financed."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "2020"
+  ],
+  [
+   "CITY",
+   "Kansas City, USA"
+  ],
+  [
+   "LEAGUE",
+   "NWSL"
+  ],
+  [
+   "STADIUM",
+   "CPKC Stadium (11,500)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "5–4",
+   "head": "AN OPENING NIGHT TO REMEMBER",
+   "body": "The first match at the new stadium, on 16 March 2024, was a 5–4 win over the Portland Thorns in front of a sell-out crowd."
+  },
+  {
+   "big": "65",
+   "head": "POINTS IN ONE SEASON",
+   "body": "The Current won the 2025 NWSL Shield with 65 points, a league record for a regular season."
+  },
+  {
+   "big": "2026",
+   "head": "THE FIRST CHAMPIONSHIP",
+   "body": "In November 2026 they beat the Washington Spirit 2–1 in the final to win their first NWSL title."
+  }
+ ],
+ "question": "Should every women's team have a stadium of its own?",
+ "music": "own-01-warm.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/CPKC_Stadium",
+  "https://en.wikipedia.org/wiki/Kansas_City_Current",
+  "https://prnewswire.com/news-releases/kansas-city-current-announces-multi-year-front-of-kit-partnership-with-united-way-of-greater-kansas-city-302029906.html",
+  "https://www.aljazeera.com/sports/2026/11/22/kansas-city-current-nwsl-2026-final-washington-spirit-womens-soccer"
+ ],
+ "notes": "Sponsor check 17.12.2026: front of kit United Way of Greater Kansas City (charity, since 2024), sleeve Blue KC (health insurer), lower back CVS Health, kit Nike. No betting sponsor. Cover photo shows the stadium under construction (2023).",
+ "style": {
+  "bg": "split",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.5,
+  "pace": 0.92,
+  "big_first": false,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1112
+ }
+}

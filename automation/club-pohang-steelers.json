@@ -1,0 +1,105 @@
+{
+ "slug": "pohang-steelers",
+ "name": "Pohang Steelers",
+ "short": "POHANG STEELERS",
+ "city": "Pohang",
+ "country": "SOUTH KOREA",
+ "flag_file": "Flag_of_South_Korea.svg",
+ "colours": [
+  [
+   200,
+   16,
+   46
+  ],
+  [
+   20,
+   20,
+   20
+  ]
+ ],
+ "accent": [
+  230,
+  50,
+  60
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Pohang080413 1.jpg",
+  "credit": "Photo: WAKA77 / Wikimedia Commons, public domain"
+ },
+ "hook": [
+  "A STEELWORKS",
+  "BUILT KOREA'S FIRST",
+  "*FOOTBALL STADIUM"
+ ],
+ "story": {
+  "head": "THE STEEL YARD",
+  "body": "In 1990 the steel company behind the club opened the Steel Yard in Pohang: South Korea's first stadium built only for football, with the stands just a few metres from the pitch."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "1973"
+  ],
+  [
+   "CITY",
+   "Pohang, South Korea"
+  ],
+  [
+   "COLOURS",
+   "Red and black"
+  ],
+  [
+   "LEAGUE",
+   "K League 1"
+  ],
+  [
+   "GROUND",
+   "Pohang Steel Yard (15,546)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "3",
+   "head": "TIMES CHAMPIONS OF ASIA",
+   "body": "Pohang won Asia's top club competition in 1997, 1998 and 2009."
+  },
+  {
+   "big": "6",
+   "head": "KOREAN CUP TITLES",
+   "body": "Their sixth cup came in 2024: a 3–1 win after extra time against rivals Ulsan in the final."
+  },
+  {
+   "big": "POSCO",
+   "head": "A WORKS TEAM",
+   "body": "The club began as the team of the Pohang Iron and Steel Company, today POSCO, which still owns it."
+  }
+ ],
+ "question": "Would you like the stands this close to the pitch?",
+ "music": "own-08-hardrock.mp3",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pohang_Steelers",
+  "https://newsroom.posco.com/en/welcome-koreas-first-home-football-pohangs-iconic-steel-yard",
+  "https://www.koreatimes.co.kr/amp/sports/20241130/pohang-steelers-win-2nd-straight-korea-cup-football-tournament",
+  "https://en.wikipedia.org/wiki/Pohang_Steel_Yard"
+ ],
+ "notes": "Sponsor check 17.12.2026: owned by and shirt sponsored by POSCO (steel). No betting sponsor found.",
+ "style": {
+  "bg": "blur",
+  "align": "left",
+  "header": "logo-left",
+  "order": "facts-first",
+  "motion": "out",
+  "hook_y": 0.4,
+  "pace": 0.96,
+  "big_first": true,
+  "trans": [
+   "circleopen",
+   "fade",
+   "slideup"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1126
+ }
+}
