@@ -27,3 +27,13 @@
 - 17.12.2026 (Lars): alt texts added to the 28 Bluesky/Pinterest posts of 21.–27.12. via updateScheduledPost; Metricool also accepts alt text on video posts. All 35 still PENDING.
 
 - 2026-12-21 | Write test from a scheduled task (Lars 21.12.2026): push OK, nothing posted or scheduled
+
+## 22.12.2026 – week 4 scheduled (automatic weekly run)
+- Range: last scheduled day was 27.12., planned 28.12.2026–03.01.2027.
+- 35 posts (7 items × YouTube Short, Bluesky image, Pinterest image, Bluesky video, Pinterest video) in Metricool brand 8567668, all PENDING (5 per day verified). Payloads: calls-2026-12-28.json from texts-week4.md; alt texts on all 28 Bluesky/Pinterest posts.
+- 28.12 The Strongest (Bolivia) · 29.12 Real Unión (Spain) · 30.12 TP Mazembe (DR Congo) · 31.12 Angel City FC (USA, women) · 01.01 LIST TEST "5 countries' oldest clubs: by founding year" (Genoa 1893, Recreativo 1889, Queen's Park 1867, Wrexham 1864, Sheffield FC 1857) · 02.01 Bengaluru FC (India) · 03.01 London City Lionesses (England, women).
+- Music: own-07-rock, own-01-warm, own-08-hardrock, own-06-piano, own-04-lofi, own-05-upbeat, own-07-rock (no track on two consecutive days, 27.12 was own-05).
+- Excluded after sponsor checks: Arsenal Women (Betway "Global Betting Partner" of Arsenal), Union Saint-Gilloise (Belgian National Lottery front-of-shirt to 2025-26, role in 2026-27 unclear), KB Copenhagen in the list (parent of FC Copenhagen, Unibet). Bengaluru FC: no betting brand in 2026-27 (JSW front, Century back), but had betting-surrogate sponsors in earlier seasons – re-check if reused.
+- Independent check (sub-agent): no item replaced. Fixes: Angel City attendance (19,105 in 2022 led the NWSL; 2023 leader was San Diego) and No. 22 shirt money (Player 22 Program for former players); The Strongest "about 3,600 m" instead of "almost"; list credits with each licence, "regarded as" wording for Genoa. All photo credits checked against Commons wikitext.
+- Wikimedia upload/API rate-limited (429) for ~2 h; build.py now requests standard thumb widths (1920/1280/960; 1600 gives 400). List cover switched to the Genoa photo, Wrexham entry uses the Eirian Evans Racecourse photo. LCL cover (CC0) shows spectators from behind along the rail, darkened; backup Hayes Lane geograph photo only reachable at 960 px.
+- Learnings 1b: origin/people stories and contradictions keep leading on YouTube (Kaizer Chiefs 275, Athletic 249, Kashima 244; Ajax crest 43); Pinterest still ~0 impressions; Bluesky reach only on Forest Green.
