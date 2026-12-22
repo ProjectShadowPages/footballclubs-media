@@ -1,0 +1,110 @@
+{
+ "slug": "angel-city-fc",
+ "name": "Angel City FC",
+ "short": "ANGEL CITY",
+ "city": "Los Angeles",
+ "country": "USA",
+ "flag_file": "Flag_of_the_United_States.svg",
+ "colours": [
+  [
+   232,
+   140,
+   140
+  ],
+  [
+   25,
+   25,
+   28
+  ]
+ ],
+ "accent": [
+  240,
+  150,
+  150
+ ],
+ "logo": null,
+ "cover": {
+  "file": "BMO Stadium (Los Angeles).jpg",
+  "credit": "Photo: Quintin Soloviev / Wikimedia Commons, CC BY 4.0",
+  "alt": "Aerial view of BMO Stadium in Los Angeles, with the pitch and the stands around it"
+ },
+ "hook": [
+  "15,000 SEASON",
+  "TICKETS BEFORE",
+  "*THEIR FIRST MATCH"
+ ],
+ "story": {
+  "head": "A CLUB BUILT FROM SCRATCH",
+  "body": "Angel City was announced in July 2020 by a mostly female founding group that included former US internationals. Before it played a single match in 2022, the club had sold more than 15,000 season tickets."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "2020"
+  ],
+  [
+   "CITY",
+   "Los Angeles, USA"
+  ],
+  [
+   "LEAGUE",
+   "NWSL"
+  ],
+  [
+   "FIRST SEASON",
+   "2022"
+  ],
+  [
+   "STADIUM",
+   "BMO Stadium (22,000)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "$250M",
+   "head": "A RECORD VALUATION",
+   "body": "A 2024 deal for a controlling stake valued Angel City at about $250 million, then a record for a women's sports team."
+  },
+  {
+   "big": "19,105",
+   "head": "FANS PER HOME MATCH",
+   "body": "In their first season, 2022, Angel City averaged 19,105 fans per home league match, the most in the NWSL."
+  },
+  {
+   "big": "10%",
+   "head": "SHIRTS THAT GIVE BACK",
+   "body": "10% of revenue from number 22 shirts goes to a programme that helps former NWSL players build careers in sport."
+  }
+ ],
+ "question": "Would you buy a season ticket before your team had played a match?",
+ "sources": [
+  "https://angelcity.com/club/about",
+  "https://www.espn.com/soccer/story/_/id/40576513/willow-bay-disney-ceo-iger-take-majority-stake-angel-city",
+  "https://www.si.com/soccer/angel-city-fc-becomes-most-valuable-womens-sports-team",
+  "https://en.wikipedia.org/wiki/Angel_City_FC",
+  "https://angelcity.com/acfc-post/angel-city-football-club-reveals-its-2026-season-5-jersey-flare",
+  "https://equalizersoccer.com/2022/04/28/branding-staffing-data-how-angel-city-sold-15000-season-tickets-nwsl/",
+  "https://angelcity.com/community/player22",
+  "https://soccerstadiumdigest.com/2023-nwsl-attendance/"
+ ],
+ "notes": "Sponsor check 22.12.2026 (2026 NWSL season): front of kit DoorDash (five-year deal, expired after the 2026 season; club has hired The.Team to find a replacement, none announced yet), sleeve NYX Professional Makeup (multi-year from 2025), back Sprouts Farmers Market, kit Nike; other partners incl. PNC Bank, Spectrum. No betting, casino or lottery sponsor found. Re-check front of kit before the 2027 season. Valuation worded as 'then a record' (2024) to stay conservative. Celebrity founders deliberately not named. Colours: club calls them asphalt/armor with sol rosa accent; RGB approximate. Cover: aerial photo, 7623 px wide, 2025. Backups: 'Banc-Of-California-Stadium.jpg' (Bbqnerd, CC BY-SA 4.0, 3840 px, inside the stadium, 2018); 'LAFC East Side Stadium interior.jpg' (BagmanTheEditor, CC BY-SA 4.0, 3264 px, 2018). Photos not visually checked (thumbnail host blocked); alt text based on Commons descriptions. Check 22.12.2026: attendance fact corrected to 2022 (19,105, NWSL leader; 2023 leader was San Diego); No. 22 shirts fund the Player 22 Program for former players.",
+ "style": {
+  "bg": "blur",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.4,
+  "pace": 1.04,
+  "big_first": true,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1168
+ },
+ "music": "own-06-piano.mp3"
+}

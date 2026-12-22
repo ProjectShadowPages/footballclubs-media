@@ -1,0 +1,107 @@
+{
+ "slug": "real-union",
+ "name": "Real Unión Club",
+ "short": "REAL UNIÓN",
+ "city": "Irun",
+ "country": "SPAIN",
+ "flag_file": "Flag_of_Spain.svg",
+ "colours": [
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "accent": [
+  255,
+  255,
+  255
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Grada de tribuna del Stadium Gal.JPG",
+  "credit": "Photo: Dilema / Wikimedia Commons, CC BY 3.0",
+  "alt": "The covered main stand at Stadium Gal in Irun, seen from the pitch with a goal in the foreground"
+ },
+ "hook": [
+  "A THIRD-TIER CLUB",
+  "KNOCKED OUT",
+  "*REAL MADRID"
+ ],
+ "story": {
+  "head": "A NIGHT AT THE BERNABÉU",
+  "body": "In November 2008 Real Unión, then in Spain's third tier, lost 4–3 at the Bernabéu but knocked Real Madrid out of the Copa del Rey on away goals. They had won the first leg 3–2 in Irun."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "1915"
+  ],
+  [
+   "CITY",
+   "Irun, Spain (on the French border)"
+  ],
+  [
+   "COLOURS",
+   "White and black"
+  ],
+  [
+   "LEAGUE",
+   "Primera Federación (promoted 2026)"
+  ],
+  [
+   "GROUND",
+   "Stadium Gal (opened 1926)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1929",
+   "head": "A FOUNDER OF LA LIGA",
+   "body": "Real Unión were one of the ten clubs in the very first Spanish league season in 1929."
+  },
+  {
+   "big": "4",
+   "head": "COPA DEL REY WINS",
+   "body": "The Spanish FA credits Real Unión with four Copa del Rey titles, including 1918, 1924 and 1927."
+  },
+  {
+   "big": "100",
+   "head": "A GROUND AT 100",
+   "body": "Stadium Gal opened in September 1926 with a 2–2 draw against Barcelona. It turned 100 in 2026."
+  }
+ ],
+ "question": "Which giant would you love your local club to knock out?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Real_Uni%C3%B3n",
+  "https://rfef.es/es/noticias/campeonato-y-ascenso-primera-federacion-versus-e-learning-para-el-real-union-club",
+  "https://worldsoccertalk.com/2008/11/12/union-make-history-in-copa/",
+  "https://www.ondavasca.com/el-stadium-gal-celebra-este-sabado-su-centenario/",
+  "https://realunionclub.com/el-real-union-club-aprueba-un-presupuesto-de-354-millones-de-euros-para-la-temporada-2026-2027/"
+ ],
+ "notes": "Sponsor check 22.12.2026: 2026-27 kit by Macron, front-of-shirt main sponsor Ekipate (footyheadlines/Football Kit Archive, June 2026; company type not independently confirmed, no gambling link found); club partner TESA ASSA ABLOY (locks/access systems, deal to June 2027). No sleeve or back sponsor found in sources; no betting, casino or lottery sponsor found. Chosen as fallback because first choice Union Saint-Gilloise was excluded (Belgian National Lottery front-of-shirt sponsor up to 2025-26, talks on a continued non-principal deal reported May 2026, outcome unconfirmed). Copa del Rey count: RFEF says four; the 1913 win was as Racing de Irún, so only 1918/1924/1927 are named. 1929 first league season (some sources say league founded 1928). Cover photo could not be viewed (Commons rate limit); alt based on file description 'Tribune Tier Gal Stadium in Irun' (2816x2112, 2010) – please check visually. Backup photo: 'Fachada principal del Stadium Gal.JPG' (Dilema, CC BY 3.0, 2816x2112, main façade – may show club crest). Ekipate: main sponsor, company set up by the Emery family (club site); not a betting firm.",
+ "style": {
+  "bg": "split",
+  "align": "left",
+  "header": "logo-left",
+  "order": "facts-first",
+  "motion": "out",
+  "hook_y": 0.5,
+  "pace": 1.08,
+  "big_first": false,
+  "trans": [
+   "circleopen",
+   "fade",
+   "slideup"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1154
+ },
+ "music": "own-01-warm.mp3"
+}

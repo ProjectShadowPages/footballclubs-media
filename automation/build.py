@@ -24,7 +24,7 @@ def commons(fname, width=1600):
     md = hashlib.md5(fname.encode()).hexdigest()
     q = urllib.parse.quote(fname)
     ext = ".png" if fname.lower().endswith(".svg") else ""
-    urls = [f"https://upload.wikimedia.org/wikipedia/commons/thumb/{md[0]}/{md[:2]}/{q}/{w}px-{q}{ext}" for w in (width, 1280, 960)]
+    urls = [f"https://upload.wikimedia.org/wikipedia/commons/thumb/{md[0]}/{md[:2]}/{q}/{w}px-{q}{ext}" for w in ((1920 if width >= 1600 else width), 1280, 960)]  # Wikimedia only serves standard thumb widths
     urls.append(f"https://upload.wikimedia.org/wikipedia/commons/{md[0]}/{md[:2]}/{q}")
     for u in urls:
         r = subprocess.run(["curl", "-s", "-f", "-L", "--max-time", "45", "--retry", "2", "--retry-delay", "10", "-A", UA, "-o", out, u])

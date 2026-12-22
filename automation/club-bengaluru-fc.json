@@ -1,0 +1,108 @@
+{
+ "slug": "bengaluru-fc",
+ "name": "Bengaluru FC",
+ "short": "BENGALURU FC",
+ "city": "Bengaluru",
+ "country": "INDIA",
+ "flag_file": "Flag_of_India.svg",
+ "colours": [
+  [
+   0,
+   71,
+   171
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "accent": [
+  255,
+  255,
+  255
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Kanteerava Outdoor 11.JPG",
+  "credit": "Photo: Sanyam Bahga / Wikimedia Commons, CC BY-SA 3.0",
+  "alt": "A running track outside Sree Kanteerava Stadium in Bengaluru, with the stadium and its floodlights behind it"
+ },
+ "hook": [
+  "THIS CLUB WON",
+  "THE LEAGUE AT",
+  "*9 MONTHS OLD"
+ ],
+ "story": {
+  "head": "CHAMPIONS IN YEAR ONE",
+  "body": "Bengaluru FC were founded in July 2013 and clinched the 2013–14 I-League in April 2014, with a game to spare. They were the first club to win the I-League in their debut season."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "20 July 2013"
+  ],
+  [
+   "CITY",
+   "Bengaluru, India"
+  ],
+  [
+   "COLOURS",
+   "Blue and white"
+  ],
+  [
+   "NICKNAME",
+   "The Blues"
+  ],
+  [
+   "LEAGUE",
+   "Indian Super League"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "4–2",
+   "head": "THE TITLE-WINNING NIGHT",
+   "body": "Bengaluru sealed the 2013–14 title with a 4–2 win away at Dempo in Goa on 21 April 2014."
+  },
+  {
+   "big": "2016",
+   "head": "A FIRST FOR INDIA",
+   "body": "Bengaluru became the first Indian club to reach the AFC Cup final. They lost 1–0 to Iraq's Air Force Club in Doha."
+  },
+  {
+   "big": "117'",
+   "head": "THE LATE HEADER",
+   "body": "Defender Rahul Bheke headed in the 117th-minute winner against FC Goa to give Bengaluru their first ISL title in 2019."
+  }
+ ],
+ "question": "Could a brand-new club win the league in your country?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/2013%E2%80%9314_I-League",
+  "https://www.business-standard.com/article/pti-stories/bengaluru-fc-crowned-champions-on-i-league-debut-114042101007_1.html",
+  "https://www.the-aiff.com/article/bengaluru-fc-create-history-become-first-indian-club-to-enter-afc-cup-final",
+  "https://www.indiansuperleague.com/news/bhekes-late-header-earns-bengaluru-the-hero-isl-2018-19-crown",
+  "https://en.wikipedia.org/wiki/Bengaluru_FC",
+  "https://sportsmintmedia.com/isl-2026-27-bengaluru-fc-renew-commercial-strength-for-ongoing-season/"
+ ],
+ "notes": "Sponsor check 22.12.2026: 2026-27 back-of-shirt and principal sponsor Century Real Estate (renewed Oct 2026); new sleeve partner reported (Flamingo Health, recovery partner – placement implied, not stated outright); other partners ACT Fibernet, Bangalore Baptist Hospital, Gold's Gym, TrionTotte. Front-of-shirt 2026-27: JSW, kit Puma (2026-27 ISL kit table, checked by independent check 22.12.2026). No betting, casino or lottery sponsor found for the current season. Caution: in earlier seasons the club carried betting-surrogate brands (DafaNews 2019-20, Parimatch Sports 2022, Batery 2024) – none found for 2026-27. '9 months': founded 20 July 2013, title clinched 21 April 2014. Stadium capacity left out (sources differ: 24,000 vs 25,810). Cover photo could not be viewed (Commons rate limit); it is only 1024x685 px and from 2012 (before 2014 renovation) – alt kept generic, please check visually or replace. Backups: 'Sree kanteerava stadium,Bangalore.jpg' (Shakkeerpadathakayil, CC BY-SA 3.0, 960x717, renovated stadium 2014); 'Sree Kanteerava Stadium.jpg' (licence/size not verified).",
+ "style": {
+  "bg": "panel",
+  "align": "left",
+  "header": "logo-left",
+  "order": "facts-first",
+  "motion": "out",
+  "hook_y": 0.46,
+  "pace": 0.92,
+  "big_first": true,
+  "trans": [
+   "circleopen",
+   "fade",
+   "slideup"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1182
+ },
+ "music": "own-05-upbeat.mp3"
+}

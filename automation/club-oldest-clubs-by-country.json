@@ -1,0 +1,146 @@
+{
+ "slug": "oldest-clubs-by-country",
+ "name": "Oldest clubs by country",
+ "format": "list",
+ "short": "FOUNDING YEARS",
+ "city": "Europe",
+ "country": "five countries",
+ "colours": [],
+ "accent": [
+  201,
+  162,
+  39
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Stadio Luigi Ferraris di Genova con il quartiere Marassi (cropped).jpg",
+  "credit": "Photo: Gabriel Rinaldi / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "Stadio Luigi Ferraris in Genoa seen from above, a red-brick stadium with a white roof among apartment blocks"
+ },
+ "hook": [
+  "THE OLDEST CLUBS",
+  "IN 5 COUNTRIES",
+  "*BY FOUNDING YEAR"
+ ],
+ "story": {
+  "head": "FOUNDING YEAR",
+  "body": "Five clubs, each regarded as the oldest in its country, ranked by the year they were founded. The oldest comes last."
+ },
+ "profile": [
+  [
+   "Genoa",
+   "Italy"
+  ],
+  [
+   "Recreativo",
+   "Spain"
+  ],
+  [
+   "Queen's Park",
+   "Scotland"
+  ],
+  [
+   "Wrexham",
+   "Wales"
+  ],
+  [
+   "Sheffield FC",
+   "England"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1893",
+   "head": "Genoa CFC, Italy",
+   "body": "Founded in 1893 by English expats, Genoa is regarded as Italy's oldest active club.",
+   "flag_file": "Flag_of_Italy.svg",
+   "photo": {
+    "file": "Stadio Luigi Ferraris di Genova con il quartiere Marassi (cropped).jpg",
+    "credit": "Photo: Gabriel Rinaldi / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "big": "1889",
+   "head": "Recreativo de Huelva, Spain",
+   "body": "Founded in 1889, the 'Decano' is regarded as the oldest football club in Spain.",
+   "flag_file": "Flag_of_Spain.svg",
+   "photo": {
+    "file": "Nuevo Colombino Huelva.jpg",
+    "credit": "Photo: anonymous / Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "big": "1867",
+   "head": "Queen's Park, Scotland",
+   "body": "Founded in Glasgow in 1867, Queen's Park is Scotland's oldest football club.",
+   "flag_file": "Flag_of_Scotland.svg",
+   "photo": {
+    "file": "Hampden Park (Glasgow) aerial view cropped.jpg",
+    "credit": "Photo: Dan Kearney, cropped by Blackcat / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "big": "1864",
+   "head": "Wrexham AFC, Wales",
+   "body": "Founded in 1864, Wrexham is regarded as the oldest football club in Wales.",
+   "flag_file": "Flag_of_Wales.svg",
+   "photo": {
+    "file": "The Racecourse Ground, Wrexham - geograph.org.uk - 623172.jpg",
+    "credit": "Photo: Eirian Evans / Wikimedia Commons, CC BY-SA 2.0"
+   }
+  },
+  {
+   "big": "1857",
+   "head": "Sheffield FC, England",
+   "body": "Founded in 1857, Sheffield FC is recognised by FIFA as the world's oldest club.",
+   "flag_file": "Flag_of_England.svg",
+   "photo": {
+    "file": "Sheffield F.C. - The Coach and Horses ground - geograph.org.uk - 2896162.jpg",
+    "credit": "Photo: Neil Theasby / Wikimedia Commons, CC BY-SA 2.0"
+   }
+  }
+ ],
+ "question": "Which is the oldest club in your country?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Genoa_CFC",
+  "https://www.football-italia.net/127651/happy-125th-birthday-genoa",
+  "https://www.laliga.com/en-GB/news/recreativo-125-years-of-history",
+  "https://en.wikipedia.org/wiki/Recreativo_de_Huelva",
+  "https://spfl.co.uk/news/queen039s-park-celebrate-150th-birthday",
+  "https://en.wikipedia.org/wiki/Queen%27s_Park_F.C.",
+  "https://en.wikipedia.org/wiki/Wrexham_A.F.C.",
+  "https://footballhistory.org/club/wrexham.html",
+  "https://en.wikipedia.org/wiki/Sheffield_F.C.",
+  "https://www.si.com/soccer/2017/10/24/worlds-first-and-oldest-football-club-sheffield-fc-celebrates-160th-birthday",
+  "https://www.athletic-club.eus/en/news/2026/03/25/get-to-know-sheffield-fc-the-world-s-oldest-football-club/",
+  "https://www.footballkitarchive.com/el/genoa-cfc-istoria-choregon-t254/",
+  "https://www.howdengroup.com/it-it/howden-partner-del-genoa-cfc-le-stagioni-sportive-20252026-e-20262027-howden-italia",
+  "https://www.footballkitarchive.com/es/camiseta-local-recreativo-de-huelva-2026-27-495682/",
+  "https://www.footballkitarchive.com/recreativo-de-huelva-sponsor-history",
+  "https://queensparkfc.co.uk/take-it-as-red-introducing-queens-park-away-kit-2026-27/",
+  "https://en.wikipedia.org/wiki/2026%E2%80%9327_Scottish_Championship",
+  "https://www.si.com/soccer/wrexham-land-major-shirt-sponsorship-deal-more-changes",
+  "https://www.fck.dk/en/node/57136",
+  "https://www.fck.dk/en/node/47606"
+ ],
+ "notes": "Prepared 22.12.2026 for the Friday LIST TEST. SWAP: KB (Denmark, 1876) replaced by Wrexham (Wales, 1864): KB's claim is solid (fck.dk: Denmark's oldest club, April 1876), but KB is FC Copenhagen's parent club, FCK's shirt sponsor is Unibet (betting) and FCK played in the KB 150 jersey; KB's own kit sponsors could not be verified. Order changed accordingly (1893, 1889, 1867, 1864, 1857). SPONSOR CHECK 22.12.2026 (2026-27): Genoa - kit Kappa, front Pulsee (energy, 2023-27), Howden sleeve on pre-match/training shirts; gambling shirt ads banned in Italy (Decreto Dignita). Recreativo - adidas, front Atlantic Copper (copper smelter) on the 2026-27 home kit. Queen's Park - adidas, front City Facilities Management, kit sponsors Call Robert Accident Repair, MD Green Pharmacy, Oracle Law, back ScotHoist. Wrexham - checked 17.12.2026: front Firefox, sleeve Nex Playground, back RBC, Macron. Sheffield FC - checked 17.12.2026: adidas, Meadowhall. No betting/casino/lottery sponsor found. WORDING: Recreativo and Wrexham 'regarded as' (Recre founding date 18 or 23 Dec 1889 differs by source, other Spanish claims exist; Wrexham's 'oldest in Wales' line carries a failed-verification tag on Wikipedia, crest date changed from 1873 to 1864). Genoa 'oldest existing' (founded 7 Sep 1893 as Genoa Cricket and Athletic Club). Sheffield: FIFA-recognised oldest club in the world (24 Oct 1857). Queen's Park: 9 July 1867. PHOTOS: Wrexham and Sheffield fact photos and credits reused from club-wrexham.json / club-sheffield-fc.json (verified 17.12.2026). Cover licence taken from the file page text (Eirian Evans, 27.11.2007, CC BY-SA 2.0, view from the NEWI campus) - re-check on Commons. Genoa, Recreativo and Queen's Park have NO photo yet: Commons file pages could not be opened and the Commons API returned 429. Candidates to verify: 'Genoa Cricket and Football Club (ca. 1899–1900).jpg' (team photo, unknown author, licence not seen), 'Queen's Park FC 1874 (2).jpg' (historic team photo, licence not seen); Recreativo: search 'Estadio Nuevo Colombino' or the 1889 team photo. Flags: Flag_of_Wales.svg used for Wrexham. PHOTOS added 22.12.2026 (licence read from Commons wikitext): Genoa – Stadio Luigi Ferraris from S. Bartolomeo, Gabriel Rinaldi, CC BY-SA 4.0; Recreativo – Estadio Nuevo Colombino, anonymous, PD-self; Queen's Park – Hampden Park aerial (Queen's Park built and owned Hampden until 2020), Dan Kearney cropped by Blackcat, CC BY-SA 3.0. Cover changed to the Genoa photo (Racecourse files rate-limited); Wrexham entry uses Eirian Evans' Racecourse photo.",
+ "style": {
+  "bg": "split",
+  "align": "center",
+  "header": "logo-left",
+  "order": "profile-first",
+  "motion": "panr",
+  "hook_y": 0.5,
+  "pace": 1.0,
+  "big_first": true,
+  "trans": [
+   "smoothup",
+   "fadeblack",
+   "wipeleft"
+  ],
+  "nfacts": 5,
+  "fact_order": "reverse",
+  "seed": 1175
+ },
+ "music": "own-04-lofi.mp3"
+}

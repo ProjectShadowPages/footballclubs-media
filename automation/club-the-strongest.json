@@ -1,0 +1,106 @@
+{
+ "slug": "the-strongest",
+ "name": "The Strongest",
+ "short": "THE STRONGEST",
+ "city": "La Paz",
+ "country": "BOLIVIA",
+ "flag_file": "Flag_of_Bolivia.svg",
+ "colours": [
+  [
+   255,
+   204,
+   0
+  ],
+  [
+   20,
+   20,
+   20
+  ]
+ ],
+ "accent": [
+  255,
+  204,
+  0
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Estadio_Hernando_Siles.jpg",
+  "credit": "Photo: Daniel Illatarco / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "A night match at Estadio Hernando Siles in La Paz, seen from high in the stands, with players in yellow and black on the pitch"
+ },
+ "hook": [
+  "THEIR HOME GROUND",
+  "IS ABOUT",
+  "*3,600 M HIGH"
+ ],
+ "story": {
+  "head": "FOOTBALL IN THIN AIR",
+  "body": "The Strongest play at Estadio Hernando Siles in La Paz, about 3,600 metres above sea level. Many visiting teams find the thin air hard to cope with."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "8 April 1908"
+  ],
+  [
+   "CITY",
+   "La Paz, Bolivia"
+  ],
+  [
+   "COLOURS",
+   "Yellow and black"
+  ],
+  [
+   "NICKNAME",
+   "El Tigre (The Tiger)"
+  ],
+  [
+   "GROUND",
+   "Estadio Hernando Siles"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "1908",
+   "head": "BOLIVIA'S OLDEST",
+   "body": "Founded on 8 April 1908, The Strongest is regarded as the oldest active football club in Bolivia."
+  },
+  {
+   "big": "TIGRE",
+   "head": "AN ENGLISH NAME",
+   "body": "The club has an English name, but fans call it El Tigre (The Tiger). It plays in yellow and black stripes."
+  },
+  {
+   "big": "1930",
+   "head": "A HISTORIC GROUND",
+   "body": "Estadio Hernando Siles opened in 1930. The Strongest share it with city rivals Bolívar."
+  }
+ ],
+ "question": "Could your team win a match at 3,600 metres?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/The_Strongest",
+  "https://en.wikipedia.org/wiki/Hernando_Siles_Stadium",
+  "https://abcnews.go.com/Sports/wireStory/bolivia-moves-world-cup-qualifier-higher-altitude-hoping-113353566",
+  "https://www.lostiempos.com/deportes/futbol/20260408/tigre-celebra-sus-118-anos-vida-se-tendra-homenaje-austero-misa"
+ ],
+ "notes": "Sponsor check 22.12.2026: 2026 kits (home, away, third, anniversary, GK) by Marathon Sports, front-of-shirt sponsor KIA (footballkitarchive.com). No sleeve/back sponsors documented; searches for The Strongest + betting brands (Betano, Ecuabet, 1xBet, Bet365, Doradobet, Jugabet) found no link. No betting sponsor found (sleeve/back not fully verifiable from photos). Altitude: Wikipedia 3,582 m; AP implies about 3,590 m (El Alto 4,150 m is 560 m higher) – hence 'almost 3,600 m'. Stadium is shared with Bolívar and others. Chaco War history deliberately left out. Backup photos: 'Hernando_Siles_Stadium_-_La_Paz.jpg' (psyberartist, CC BY 2.0, 3130x2286, stadium in Miraflores; content not visually checked), 'The_stadium,_Miraflores_Bajo_from_Killi-Killi.jpg' (juhauski72, CC BY 2.0, 1600x1200, stadium seen from Killi-Killi viewpoint).",
+ "style": {
+  "bg": "blur",
+  "align": "center",
+  "header": "logo-left",
+  "order": "profile-first",
+  "motion": "panr",
+  "hook_y": 0.4,
+  "pace": 0.92,
+  "big_first": false,
+  "trans": [
+   "smoothup",
+   "fadeblack",
+   "wipeleft"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1147
+ },
+ "music": "own-07-rock.mp3"
+}

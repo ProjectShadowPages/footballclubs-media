@@ -1,0 +1,107 @@
+{
+ "slug": "london-city-lionesses",
+ "name": "London City Lionesses",
+ "short": "LC LIONESSES",
+ "city": "London",
+ "country": "ENGLAND",
+ "flag_file": "Flag_of_England.svg",
+ "colours": [
+  [
+   20,
+   20,
+   24
+  ],
+  [
+   0,
+   185,
+   195
+  ]
+ ],
+ "accent": [
+  0,
+  200,
+  210
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Hayes lane.jpg",
+  "credit": "Photo: Tnmthalfshell / Wikimedia Commons, CC0",
+  "alt": "Hayes Lane football ground in Bromley during a pre-season match"
+ },
+ "hook": [
+  "A CLUB WITH",
+  "NO MEN'S TEAM",
+  "*MADE THE WSL"
+ ],
+ "story": {
+  "head": "THE BREAKAWAY CLUB",
+  "body": "London City Lionesses were founded in May 2019 as an independent breakaway from Millwall Lionesses. Six years later they won the Women's Championship and reached the Women's Super League."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "2019"
+  ],
+  [
+   "CITY",
+   "London, England"
+  ],
+  [
+   "LEAGUE",
+   "Women's Super League"
+  ],
+  [
+   "GROUND",
+   "Hayes Lane, Bromley (5,150)"
+  ],
+  [
+   "STATUS",
+   "Independent women's club"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "43",
+   "head": "POINTS TO WIN THE TITLE",
+   "body": "They won the 2024–25 Women's Championship with 43 points, sealing it with a 2–2 draw at Birmingham City on the final day."
+  },
+  {
+   "big": "6TH",
+   "head": "A STRONG FIRST SEASON",
+   "body": "In their first top-flight season, 2025–26, they finished sixth of the 12 clubs in the Women's Super League."
+  },
+  {
+   "big": "NIKE",
+   "head": "THE KIT MAKER WENT ON THE FRONT",
+   "body": "In September 2026 Nike, already their kit supplier, also became front-of-shirt sponsor. The club calls it a landmark deal."
+  }
+ ],
+ "question": "Can a women's club succeed without a men's team behind it?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/London_City_Lionesses",
+  "https://skysports.com/football/news/28508/13355279/london-city-lionesses-promoted-to-womens-super-league-after-clinching-womens-championship-title",
+  "https://www.goal.com/en/lists/who-are-london-city-lionesses-big-spending-wsl-newcomers-gatecrash-title-race/bltc94e0d2dce260de4",
+  "https://www.londoncitylionesses.com/post/london-city-lionesses-and-nike-announce-landmark-multi-year-deal",
+  "https://www.sportcal.com/news/nike-and-london-city-pen-largest-front-of-shirt-deal-in-womens-soccer/"
+ ],
+ "notes": "REPLACEMENT for Arsenal Women, which failed the sponsor check 22.12.2026: Arsenal's kit/shirt partners are clean (adidas, Emirates front, Deel sleeve from 2026-27), but Betway is listed as Arsenal's 'Global Betting Partner' (multi-year deal from 2023-24, still listed among global partners) -> excluded. Sponsor check London City Lionesses 22.12.2026 (2026-27): front of shirt Nike (multi-year, from 4 Sep 2026; Goddess of Victory instead of swoosh), kit Nike (extended to 2030-31), club partners Nike and Mastercard. No sleeve or back sponsor found; no betting, casino or lottery partner found. Story avoids owner focus. 'Only independent club in the WSL' (Goal, 2025) / 'first fully independent team' to reach the top flight (Wikipedia) – hook worded as 'no men's team' to stay safe. Record claim for the Nike deal (club/BBC via Sportcal: 'largest ever front-of-shirt deal in women's football', value undisclosed) left out of the fact as unverified. Colours: 2026-27 home kit 'Hyperturq'; RGB approximate. Cover: CC0, 3968 px, 2018 (Crystal Palace XI v Bromley pre-season). Backups: 'Bromley vs. Notts County (2021).jpg' (FromMorningToMidnight, CC BY-SA 4.0, 5152 px); 'Hayes Lane Stadium (geograph 3359000).jpg' (Martin Addison, CC BY-SA 2.0, 1600 px). Photos not visually checked (thumbnail host blocked); alt text from Commons descriptions.",
+ "style": {
+  "bg": "blur",
+  "align": "left",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.4,
+  "pace": 1.08,
+  "big_first": false,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1189
+ },
+ "music": "own-07-rock.mp3"
+}

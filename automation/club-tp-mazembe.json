@@ -1,0 +1,106 @@
+{
+ "slug": "tp-mazembe",
+ "name": "TP Mazembe",
+ "short": "TP MAZEMBE",
+ "city": "Lubumbashi",
+ "country": "DR CONGO",
+ "flag_file": "Flag_of_the_Democratic_Republic_of_the_Congo.svg",
+ "colours": [
+  [
+   20,
+   20,
+   20
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "accent": [
+  255,
+  255,
+  255
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Downtown_Lubumbashi,_Democratic_Republic_of_the_Congo_-_20061130.jpg",
+  "credit": "Photo: Oasisk / Wikimedia Commons, CC BY 2.5",
+  "alt": "A busy street corner in downtown Lubumbashi, with a red arcaded building on the left and a curved, rounded building on the right"
+ },
+ "hook": [
+  "AFRICA'S FIRST",
+  "CLUB WORLD CUP",
+  "*FINALIST"
+ ],
+ "story": {
+  "head": "DECEMBER 2010",
+  "body": "At the 2010 Club World Cup in the UAE, Mazembe beat Pachuca and Brazil's Internacional to reach the final. They lost 3–0 to Inter, but no African club had gone that far before."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "1939"
+  ],
+  [
+   "CITY",
+   "Lubumbashi, DR Congo"
+  ],
+  [
+   "COLOURS",
+   "Black and white"
+  ],
+  [
+   "NICKNAME",
+   "Les Corbeaux (The Ravens)"
+  ],
+  [
+   "GROUND",
+   "Stade TP Mazembe"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "2–0",
+   "head": "BEATING INTERNACIONAL",
+   "body": "In the semi-final, Patou Kabangu (53') and Alain Kaluyituka (85') scored to beat the South American champions 2–0."
+  },
+  {
+   "big": "5",
+   "head": "AFRICAN TITLES",
+   "body": "Mazembe have won Africa's top club competition five times: in 1967, 1968, 2009, 2010 and 2015."
+  },
+  {
+   "big": "3",
+   "head": "CLUB WORLD CUPS",
+   "body": "Mazembe have played at the FIFA Club World Cup three times: in 2009, 2010 and 2015."
+  }
+ ],
+ "question": "Which underdog run in a big final do you remember best?",
+ "sources": [
+  "https://inside.fifa.com/en/news/tp-mazembe-s-moment-of-glory",
+  "https://www.cafonline.com/news/stat-attack-tp-mazembe/",
+  "https://en.wikipedia.org/wiki/2010_FIFA_Club_World_Cup_final",
+  "https://en.wikipedia.org/wiki/TP_Mazembe"
+ ],
+ "notes": "Sponsor check 22.12.2026: latest documented kit 2025-26 (home) by Sogam, front-of-shirt sponsor Brasimba (brewery); earlier sponsors MCK Trucks, Katanga Mining (footballkitarchive.com, Wikipedia). No 2026-27 kit yet documented; no sleeve/back sponsors listed. Search for Mazembe + betting brands (Premier Bet, 1xBet, Betpawa, paris sportifs) found no partnership. No betting sponsor found. Note: sponsor is an alcohol brand (not excluded by rules). Owner/politics deliberately left out. Fact 1 'South American champions' = Internacional were 2010 Copa Libertadores winners (Wikipedia). Backup photos: 'Le_stade_de_la_Kenya.jpg' (Radio Okapi, CC BY 2.0, 2576x1920, Stade Frédéric Kibasa Maliba in Lubumbashi, Mazembe's former home; content not visually checked, may show crowd), 'Square_in_Lubumbashi,_2011.jpg' (T. Thielemans, CC BY 3.0, 4288x2848, a square in Lubumbashi). No Commons photos of Stade TP Mazembe exist.",
+ "style": {
+  "bg": "panel",
+  "align": "left",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.46,
+  "pace": 0.96,
+  "big_first": false,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1161
+ },
+ "music": "own-08-hardrock.mp3"
+}
