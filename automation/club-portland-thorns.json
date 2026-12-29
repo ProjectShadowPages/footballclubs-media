@@ -1,0 +1,112 @@
+{
+ "slug": "portland-thorns",
+ "name": "Portland Thorns FC",
+ "short": "THORNS FC",
+ "city": "Portland",
+ "country": "USA",
+ "flag_file": "Flag_of_the_United_States.svg",
+ "colours": [
+  [
+   190,
+   30,
+   45
+  ],
+  [
+   20,
+   20,
+   20
+  ]
+ ],
+ "accent": [
+  220,
+  40,
+  60
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Portland Thorns vs Chicago Red Stars pregame 20230521.jpg",
+  "credit": "Photo: Socccc / Wikimedia Commons, CC0",
+  "alt": "the stands of Providence Park in Portland before a Thorns match, with spectators in red, a white roof and a construction crane against a cloudy sky"
+ },
+ "hook": [
+  "13,320 FANS A GAME",
+  "IN YEAR ONE:",
+  "*3X THE AVERAGE"
+ ],
+ "story": {
+  "head": "A CITY THAT SHOWS UP",
+  "body": "In 2013, the NWSL's first season, the league averaged 4,270 fans a game. The Thorns averaged 13,320 at the ground now called Providence Park."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "2012"
+  ],
+  [
+   "CITY",
+   "Portland, Oregon, USA"
+  ],
+  [
+   "LEAGUE",
+   "NWSL"
+  ],
+  [
+   "GROUND",
+   "Providence Park"
+  ],
+  [
+   "TITLES",
+   "NWSL 2013, 2017, 2022"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "2013",
+   "head": "THE FIRST CHAMPIONS",
+   "body": "They won the first NWSL Championship in 2013, beating the Western New York Flash 2–0 away from home."
+  },
+  {
+   "big": "7",
+   "head": "SEVEN YEARS ON TOP",
+   "body": "They led the NWSL in average attendance for seven seasons in a row, from 2013 to 2019."
+  },
+  {
+   "big": "3",
+   "head": "FIRST TO THREE TITLES",
+   "body": "With titles in 2013, 2017 and 2022, they became the first club to win three NWSL Championships."
+  }
+ ],
+ "question": "Does your city turn out for its women's team?",
+ "sources": [
+  "https://oregonencyclopedia.org/articles/portland-thorns",
+  "https://en.wikipedia.org/wiki/National_Women%27s_Soccer_League_attendance",
+  "https://www.foxnews.com/sports/thorns-and-reign-paint-picture-of-nwsls-mixed-results-in-its-opening-season",
+  "https://en.wikipedia.org/wiki/List_of_Portland_Thorns_FC_seasons",
+  "https://opb.org/article/2022/11/02/portland-thorns-fans-celebrate-third-nwsl-championship-providence-park",
+  "https://www.timbers.com/thornsfc/news/first-team-to-three-stars",
+  "https://www.thescore.com/news/3662494",
+  "https://www.thorns.com/news/portland-thorns-fc-and-ring-announce-landmark-multi-year-sponsorship-setting-new-standard-for-womens-soccer",
+  "https://analyticsblog.blinkfire.com/?p=16647",
+  "https://www.kptv.com/2026/02/26/portland-thorns-unveil-electric-bloom-jersey-partnership-with-nike/"
+ ],
+ "notes": "Sponsor check 29.12.2026 (2026 NWSL season): front of shirt Ring (Amazon-owned home security, multi-year from Feb 2025; thorns.com), back Alaska Airlines, no sleeve sponsor listed (Blinkfire '2026 NWSL kit sponsors', 18/25.03.2026), kit Nike ('Electric Bloom' 2026 kit, KPTV 26.02.2026). Other 2026 partners found: KeyBank, Bank of America, Treasure AI. No betting, casino or lottery sponsor found (search for Thorns + sportsbook/betting/casino found none; a Spirit Mountain Casino deal in the results belongs to the Portland Fire basketball team, which shares Treasure AI as a partner with the Thorns – no sign the casino deal covers the Thorns). Attendance: 13,320 average in 2013 (Oregon Encyclopedia; Wikipedia NWSL attendance), league average 4,270 (Wikipedia); AP 24.05.2013 had 13,342 vs 4,229 after six weeks. '3X' = 13,320/4,270 = about 3.1. Oregon Encyclopedia's 'other seven clubs combined averaged 2,980' is ambiguous, so not used. Led attendance 2013–2019, seven straight seasons (Oregon Encyclopedia + Wikipedia); Wikipedia also lists 2021 and 2025 as Portland-led, but only one source -> not used. First to three titles (OPB 2022; club site); the 2026 title went to Kansas City Current (their first, theScore), so Portland are still the only three-time champions. The ground was called Jeld-Wen Field in 2013, hence 'now called Providence Park'. 2021–22 ownership/abuse scandal deliberately left out. Two NWSL items already exist (Angel City, KC Current) – mix the region in the week accordingly. Cover: Commons page read via curl: CC0, author Socccc, own work, 3,625 x 990 px (very wide panorama – check the crop), 21 May 2023 (that match drew 20,402 per the Wikipedia seasons list). Not visually checked (thumbnail hosts blocked); alt from the Commons description. Backups: 'Thorns, Oct. 2016 - 2.jpg' (Another Believer, CC BY-SA 3.0, 5,312 x 2,988 px, Thorns match Oct 2016, content not checked); 'Portland Thorns FC mid-game at Providence Park 20170617.jpg' (Oznogon, CC BY-SA 4.0, 5,684 x 1,940 px, match v Sky Blue FC, 2017). MAIN RUN 29.12.2026: cover changed to the pregame photo (Socccc, CC0, 1962x1796) because the HT panorama is only 990 px high and shows fans close up; the cached file was cropped to the top 1150 px (1920 px thumb) so the large club-crest tifo on the pitch is cut off – re-crop if rebuilt.",
+ "style": {
+  "bg": "split",
+  "align": "left",
+  "header": "logo-left",
+  "order": "facts-first",
+  "motion": "out",
+  "hook_y": 0.5,
+  "pace": 1.04,
+  "big_first": false,
+  "trans": [
+   "circleopen",
+   "fade",
+   "slideup"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1238
+ },
+ "music": "own-01-warm.mp3"
+}

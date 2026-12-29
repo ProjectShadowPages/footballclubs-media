@@ -1,0 +1,133 @@
+{
+ "slug": "continental-titles-by-continent",
+ "name": "Most continental titles by continent",
+ "format": "list",
+ "short": "TITLE RECORDS",
+ "city": "Asia, Africa, Oceania, Europe",
+ "country": "four continents",
+ "colours": [],
+ "accent": [
+  201,
+  162,
+  39
+ ],
+ "logo": null,
+ "cover": {
+  "file": "King Fahd International Stadium 2020s.jpg",
+  "credit": "Photo: Meshari Alawfi / Wikimedia Commons, CC BY 4.0",
+  "alt": "The white tent-shaped main entrance of King Fahd International Stadium in Riyadh, with palm trees and an empty forecourt under a blue sky"
+ },
+ "hook": [
+  "THE MOST",
+  "CONTINENTAL TITLES",
+  "*ON 4 CONTINENTS"
+ ],
+ "story": {
+  "head": "BY CONTINENTAL TITLES",
+  "body": "The record holders of the top club competition in Asia, Africa, Oceania and Europe, ranked by continental club titles. The most comes last."
+ },
+ "profile": [
+  [
+   "Al-Hilal",
+   "Saudi Arabia"
+  ],
+  [
+   "Al Ahly",
+   "Egypt"
+  ],
+  [
+   "Auckland City",
+   "New Zealand"
+  ],
+  [
+   "Real Madrid",
+   "Spain"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "4",
+   "head": "Al-Hilal, Saudi Arabia",
+   "body": "Al-Hilal have won Asia's top club competition a record 4 times, last in 2021.",
+   "flag_file": "Flag_of_Saudi_Arabia.svg",
+   "photo": {
+    "file": "King Fahd International Stadium 2020s.jpg",
+    "credit": "Photo: Meshari Alawfi / Wikimedia Commons, CC BY 4.0"
+   }
+  },
+  {
+   "big": "12",
+   "head": "Al Ahly, Egypt",
+   "body": "Al Ahly hold the CAF Champions League record with 12 titles, the last in 2024.",
+   "flag_file": "Flag_of_Egypt.svg",
+   "photo": {
+    "file": "Cairo International Stadium 2019.jpg",
+    "credit": "Photo: Crosskimo / Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "big": "14",
+   "head": "Auckland City, New Zealand",
+   "body": "Auckland City won their 14th OFC Champions League title in 2026, a record.",
+   "flag_file": "Flag_of_New_Zealand.svg",
+   "photo": {
+    "file": "Kiwitea Street (Freyberg Field).jpg",
+    "credit": "Photo: 12chris21 / Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "big": "15",
+   "head": "Real Madrid, Spain",
+   "body": "Real Madrid have won the European Cup/Champions League a record 15 times.",
+   "flag_file": "Flag_of_Spain.svg",
+   "photo": {
+    "file": "Estadio Santiago Bernabéu 39.jpg",
+    "credit": "Photo: Luis García / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  }
+ ],
+ "question": "Which club from your country has won the most continental club titles?",
+ "sources": [
+  "https://www.thenationalnews.com/sport/football/2021/11/23/al-hilal-defeat-pohang-steelers-in-asian-champions-league-final-for-record-fourth-crown",
+  "https://www.espn.com/soccer/report/_/gameId/620791",
+  "https://guinnessworldrecords.com/world-records/482294-most-wins-of-the-asian-club-championship-afc-champions-league-by-a-football-socc",
+  "https://www.the-afc.com/en/about_afc/about_afc/the_president.html/news/afc-president-salutes-al-ahli-saudi-fc-on-historic-back-to-back-triumph",
+  "https://www.thenationalnews.com/sport/football/2026/04/25/ten-man-al-ahli-beat-machida-zelvia-to-retain-afc-champions-league-title/",
+  "https://www.cafonline.com/caf-champions-league/news/all-you-need-to-know-about-past-winners-of-the-caf-champions-league/",
+  "https://www.myjoyonline.com/al-ahly-win-record-extending-12th-caf-champions-league-title-after-beating-esperance-1-0/",
+  "https://www.oceaniafootball.com/ofc-mens-champions-league-2026-tournament-review/",
+  "https://oceaniafootballcenter.org/tag/ofc-champions-league-2026/",
+  "https://www.oceaniafootball.com/auckland-city-fc-win-record-extending-13th-ofc-mens-champions-league-title/",
+  "https://global.espn.com/football/story/_/id/40257014/champions-league-real-madrid-beat-dortmund-15th-title",
+  "https://www.eldebate.com/deportes/futbol/champions-league/20260530/asi-queda-palmares-champions-league-victoria-psg_423434.html",
+  "https://sabq.org/en/article/qeh3k5a",
+  "https://www.footyheadlines.com/2026/05/al-hilal-26-27-home-kit.html",
+  "https://www.footyheadlines.com/2026/03/official-real-madrid-extends-emirates.html",
+  "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/asi-es-la-nueva-camiseta-para-la-temporada-2026-27-03-06-2026",
+  "https://www.ockham.co.nz/about/auckland-city-fc/",
+  "https://www.footballkitarchive.com/auckland-city-2025-home-kit",
+  "https://eleconomista.com.ar/deportes/independiente-presento-camiseta-disenada-hinchas-n99546",
+  "https://www.excelsior.com.mx/deportes/patrocinios-liga-mx-que-equipos-tienen-camisetas-limpias-y-cuales-abusan-anuncios",
+  "https://www.concacaf.com/competitions/champions-cup/news/records-de-la-concacaf-copa-de-campeones-titulos-por-club-pais-y-entrenadores"
+ ],
+ "notes": "Prepared 29.12.2026 for the Friday 08.01.2027 LIST TEST. Only 4 entries (the rule allows at least 4): SOUTH AMERICA and CONCACAF DROPPED for sponsors. South America record holder Independiente (7 Copa Libertadores) wears Sportsbet as main shirt sponsor (El Economista, 06.11.2026); next is Boca Juniors (6) with Betsson (betting). Peñarol (5, sponsor Antel, Puma) passes the sponsor check but is NOT the continent's record holder, so it would break the criterion and was left out. CONCACAF: Club América and Cruz Azul share the record (7 each, Concacaf 30.01.2026; Toluca won 2026, their 3rd); América has Caliente and Cruz Azul has Novibet on the shirt (Excelsior 16.07.2026) - both betting, dropped. COUNTS (checked 29.12.2026): Al-Hilal 4 (1991, 2000 Asian Club Championship; 2019, 2021 AFC Champions League; record per AFC/The National/Guinness; Al-Ahli Saudi won the 2025 and 2026 Elite editions, so no change). Al Ahly 12 (record; Pyramids won 2025, the 2026 final was Mamelodi Sundowns v FAR Rabat, so still 12). Auckland City 14 (2026 final 2-0 v Central Coast in Ba, Fiji, fifth in a row; record). Real Madrid 15 (last in 2024; PSG won 2025 and 2026, Milan 2nd with 7). No ties at the top on these four continents. WORDING: Asian count includes the Asian Club Championship era (AFC treats it as the same competition); Real Madrid body says 'European Cup/Champions League'. SPONSOR CHECK 29.12.2026: Al-Hilal - Puma, jersey sponsor Reef (Saudi perfume brand, deal Aug 2026 to 2031, sabq.org); gambling is illegal in Saudi Arabia. Al Ahly - checked 17.12.2026: Vodafone Egypt, Haier, adidas. Auckland City - kit Dynasty, club sponsor Ockham Residential (property developer, since 2021); the exact 2026 shirt layout could not be confirmed, no betting/casino/lottery sponsor found - re-check in the independent check. Real Madrid - adidas, Emirates front (extended to 2031), HP among club partners; betting shirt sponsorship is banned in Spain. PHOTOS (licence read from Commons wikitext 29.12.2026): King Fahd International Stadium 2020s.jpg - Meshari Alawfi, own work, CC BY 4.0, 6000x4000, exterior main entrance, FoP-Saudi Arabia tag (exterior is covered; interior Saudi stadium photos are being nominated for deletion, so avoid those); the stadium hosted Al-Hilal's 2021 final win v Pohang (The National). Estadio Santiago Bernabéu 39.jpg - Luis García (Zaqarbal), GFDL/CC BY-SA 4.0, 4470x2325, west façade 2024. Al Ahly and Auckland City photos and credits copied from club-al-ahly.json / club-auckland-city.json. Rejected: Kingdom Arena.jpg (CC0 but interior of a Saudi venue, 960 px, crescent logos on screens), KingFahdInternationalStadium.jpg (fans in close-up), Estadio Santiago Bernabéu Madrid.jpg (club crests on screens). Backup cover: Estadio Santiago Bernabéu 39.jpg. Hook asks 'most continental titles on 4 continents'; if the run wants 5 entries it must use a normal item instead.",
+ "style": {
+  "bg": "split",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.46,
+  "pace": 1.08,
+  "big_first": true,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 4,
+  "fact_order": "middle-first",
+  "seed": 1224
+ },
+ "music": "own-05-upbeat.mp3"
+}

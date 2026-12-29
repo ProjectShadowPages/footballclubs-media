@@ -1,0 +1,113 @@
+{
+ "slug": "nacional-uruguay",
+ "name": "Club Nacional de Football",
+ "short": "NACIONAL",
+ "city": "Montevideo",
+ "country": "URUGUAY",
+ "flag_file": "Flag_of_Uruguay.svg",
+ "colours": [
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   0,
+   45,
+   114
+  ]
+ ],
+ "accent": [
+  218,
+  37,
+  29
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Estadio Gran Parque Central 2022.jpg",
+  "credit": "Photo: YonytecuentoCNF / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "a panoramic view of the Gran Parque Central football stadium in Montevideo, taken in 2021"
+ },
+ "hook": [
+  "THEIR CLUB GROUND",
+  "HOSTED DAY ONE OF",
+  "*THE 1ST WORLD CUP"
+ ],
+ "story": {
+  "head": "DAY ONE, 1930",
+  "body": "On 13 July 1930, the opening day of the first World Cup, Nacional's Gran Parque Central hosted USA v Belgium."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "14 May 1899"
+  ],
+  [
+   "CITY",
+   "Montevideo, Uruguay"
+  ],
+  [
+   "COLOURS",
+   "White, blue and red"
+  ],
+  [
+   "NICKNAME",
+   "El Bolso"
+  ],
+  [
+   "GROUND",
+   "Gran Parque Central"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "3",
+   "head": "SOUTH AMERICA'S BEST",
+   "body": "Nacional won the Copa Libertadores in 1971, 1980 and 1988, and the Intercontinental Cup each time."
+  },
+  {
+   "big": "1899",
+   "head": "UNIVERSITY ROOTS",
+   "body": "Nacional was founded in Montevideo on 14 May 1899 by university students, from a merger of two clubs."
+  },
+  {
+   "big": "1ST",
+   "head": "A LOCAL IDENTITY",
+   "body": "It is regarded as Latin America's first 'criollo' club, set up by locals when English clubs ruled the game."
+  }
+ ],
+ "question": "Which historic football ground would you most like to visit?",
+ "sources": [
+  "https://www.laliga.com/en-GB/news/five-things-you-may-not-know-about-club-nacional-de-football",
+  "https://www.xn--lamaana-7za.uy/actualidad/el-primer-club-criollo-del-futbol-uruguayo-cumple-121-anos",
+  "https://rsssf.org/sacups/copalib.html",
+  "https://www.elobservador.com.uy/nota/conmebol-ratifica-a-nacional-como-el-uruguayo-con-mas-copas-internacionales-201581710410/amp",
+  "https://www.thescore.com/news/1408193",
+  "https://rsssf.org/tables/30full.html",
+  "https://www.history.com/this-day-in-history/july-13/first-world-cup",
+  "https://en.wikipedia.org/wiki/2026_Liga_AUF_Uruguaya",
+  "https://footballkitarchive.com/club-nacional-de-football-kits",
+  "https://www.footyheadlines.com/0731721412/club-nacional-2026-celeste-kit-released.html",
+  "https://bolavip.com/conmebol/Por-que-le-dicen-Bolso-a-Nacional-20220316-0033.html"
+ ],
+ "notes": "FALLBACK PICK (4th in the list: Once Caldas, Colo-Colo and LDU Quito dropped). Sponsor check 29.12.2026: Once Caldas DROPPED – the club's own sponsors look clean (front Colanta, kit Reebok 2026 per footballkitarchive.com; La República 25.07.2026 lists only Colanta), but the league is officially 'Liga BetPlay Dimayor' (BetPlay = betting operator, title sponsor of all Dimayor competitions; 2026 season page) and 'Liga BetPlay Dimayor jersey patch' badges are sold, so a BetPlay sleeve patch on match shirts is very likely -> unclear with strong betting hint. Colo-Colo DROPPED: 2026 shirt sponsor JugaBet (betting; footballkitarchive.com 2026 away kit; La Tercera on the Jugabet deal). LDU Quito DROPPED: Ecuabet listed as LDU's betting sponsor (Primicias, 15.09.2026). Club Nacional PASSES on available data: kit Umbro (footyheadlines 2026 kits), main shirt sponsor Antel (Uruguay's state telecom company; 2026 Liga AUF Uruguaya kit table; footballkitarchive 'Antel since 2012'); the Uruguayan league has no betting title sponsor (2026 season page). Sleeve/back sponsors could not be verified from photos; searches for Nacional + Supermatch/Betsson/Codere found no link. (Olimpia would also have failed: the 2026 league is 'Copa de Primera Tigo Apostala'; Cienciano not checked.) Facts: '1930' worded as 'one of the two matches that opened' because France v Mexico (Estadio Pocitos) kicked off at the same time, 15:00 (RSSSF; History.com); LaLiga calls it 'the first match in World Cup history'. 'First criollo club' marked 'regarded as' (LaLiga 'Latin America's first creole team'; La Mañana interview). Students: La Mañana (interview with a former club official) says the founders were students of two university clubs (Montevideo FC and Uruguay Athletic) that merged; LaLiga confirms the merger but not the students – students detail has one detailed source plus the club's standard history. Intercontinental 1971 opponent was Panathinaikos (Ajax declined), so no 'European champions' wording; FIFA's 2017 'club world champions' recognition left out (disputed). Avoided: Abdón Porte story (tragedy), politics. Nickname 'Bolso' (bolavip). Wikipedia club article could not be fetched (permission timeout). Cover: Commons file page read via curl: 'Estadio Gran Parque Central 2022.jpg', author YonytecuentoCNF, own work, CC BY-SA 4.0, 1,985 x 1,179 px, description 'Foto panorámica del estadio Gran Parque Central en 2021' (8 June 2021). Not visually checked (thumbnail hosts blocked: upload 429, thumb.wikimedia.org 403); alt text from the Commons description – check the image for crests/close-ups before building. Backups: 'Gran Parque Central.JPG' (Baijinho, CC BY-SA 4.0, 4,608 x 3,456 px, 29 Jan 2015); 'Exterior GPC - vista desde edificio cercano.jpg' (Fedebolso, CC BY-SA 4.0, 4,000 x 3,000 px, stadium exterior from a nearby building, 2021). MAIN RUN 29.12.2026: hook/story changed to the 1930 World Cup opening day (two matches kicked off at the same time on 13 July 1930: USA v Belgium at Parque Central, France v Mexico at Pocitos); the 'founded by students' detail (one source) is no longer used. CHECK 29.12.2026: students detail kept (Wikipedia + La Mañana), worded 'by university students, from a merger of two clubs'.",
+ "style": {
+  "bg": "blur",
+  "align": "center",
+  "header": "logo-left",
+  "order": "profile-first",
+  "motion": "panr",
+  "hook_y": 0.4,
+  "pace": 0.96,
+  "big_first": false,
+  "trans": [
+   "smoothup",
+   "fadeblack",
+   "wipeleft"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1231
+ },
+ "music": "own-07-rock.mp3"
+}
