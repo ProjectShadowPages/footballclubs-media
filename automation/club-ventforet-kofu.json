@@ -1,0 +1,112 @@
+{
+ "slug": "ventforet-kofu",
+ "name": "Ventforet Kofu",
+ "short": "VF KOFU",
+ "city": "Kofu",
+ "country": "JAPAN",
+ "flag_file": "Flag_of_Japan.svg",
+ "colours": [
+  [
+   0,
+   60,
+   150
+  ],
+  [
+   200,
+   20,
+   40
+  ]
+ ],
+ "accent": [
+  0,
+  120,
+  215
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Kose Sportspark Stadium 2010-12-11.JPG",
+  "credit": "Photo: Waka77 / Wikimedia Commons, CC0",
+  "alt": "the stadium at Kose Sports Park in Kofu on a sunny day, with a rugby match on the pitch, an athletics track, spectators in the far stand and mountains behind"
+ },
+ "hook": [
+  "18TH IN JAPAN'S",
+  "SECOND TIER",
+  "*WON THE CUP"
+ ],
+ "story": {
+  "head": "A SECOND-TIER CUP RUN",
+  "body": "In 2022 Ventforet Kofu finished 18th in J2, yet won the Emperor's Cup, their first major title, by beating J1 side Sanfrecce Hiroshima on penalties."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "1965 (as Kofu Club)"
+  ],
+  [
+   "CITY",
+   "Kofu, Yamanashi"
+  ],
+  [
+   "LEAGUE",
+   "J2 League"
+  ],
+  [
+   "GROUND",
+   "JIT Recycle Ink Stadium (15,853)"
+  ],
+  [
+   "MAJOR TITLE",
+   "Emperor's Cup 2022"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "5–4",
+   "head": "WON ON PENALTIES",
+   "body": "On 16 October 2022 Kofu drew 1–1 with Sanfrecce Hiroshima in Yokohama, then won the shoot-out 5–4."
+  },
+  {
+   "big": "1ST",
+   "head": "INTO ASIA'S LAST 16",
+   "body": "Kofu won their 2023–24 AFC Champions League group, the first second-tier side to reach the knockout stage."
+  },
+  {
+   "big": "VENT",
+   "head": "WIND AND FOREST",
+   "body": "The name Ventforet mixes the French words vent (wind) and forêt (forest), after a local warlord's banner."
+  }
+ ],
+ "question": "Which giant-killing cup run do you remember most?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ventforet_Kofu",
+  "https://en.wikipedia.org/wiki/2022_Emperor%27s_Cup_final",
+  "https://www.jleague.jp/en/match/emperor/2022/101617/",
+  "https://japantimes.co.jp/sports/2022/10/16/soccer/emperors-cup-ventforet-sanfrecce",
+  "https://global.espn.com/soccer/story/_/id/37632937/former-singapore-coach-tatsuma-yoshida-leads-ventforet-kofu-stunning-emperors-cup-triumph",
+  "https://www.the-afc.com/en/club/afc_champions_league/news/shinoda_proud_of_history-makers_ventforet.html",
+  "https://japantimes.co.jp/sports/2023/12/13/soccer/ventforet-kofu-acl",
+  "https://theprint.in/sport/soccer-kofu-book-asian-champions-league-last-16-berth-as-ulsan-also-advance/1883126",
+  "https://rsssf.org/tablesj/japnames.html",
+  "https://www.footballkitarchive.com/ventforet-kofu-2026-home-kit/437459"
+ ],
+ "notes": "Sponsor check 29.12.2026: kit Mizuno (2026 and 2026-27 home, footballkitarchive / Gekisaka store), sponsor listed Hakubaku (barley and noodle food maker) on footballkitarchive 2026 home kit. Other placements (back, sleeve, shorts) could not be verified: ventforet.jp, footballchannel.jp blocked. No betting, casino or lottery link found; private sports betting is not legal in Japan. 'FIRST J2 WINNER' IS FALSE: ESPN says Kofu were 'the first second-tier outfit since FC Tokyo in 2011' to win the Emperor's Cup (FC Tokyo beat J2 Kyoto in the 2011 final) -> no 'first' claim for the cup. Japan Times: 'first J2 team to topple J1 opposition with the trophy on the line' – not used. 18th in J2 2022: Wikipedia (11W 15D 16L, 48 pts) and ESPN ('languish in 18th spot' at the time of the final). Final: 16 Oct 2022, Nissan Stadium, 1–1 (Mitsuhira 26', Kawamura 84'), 5–4 pens, 37,998 (J.League, ESPN; one Wikipedia fetch gave 15 Oct, J.League match page says Sun 16 Oct). ACL 2023-24: Group H winners (AFC, Japan Times, ThePrint: first second-division side in the knockout stage); lost round of 16 to Ulsan HD 0–3 and 1–2 (5–1 aggregate, own calculation from J.League pages); Kofu's home leg was at the National Stadium (MUFG Stadium) in Tokyo, 15,932. Name: Fūrinkazan banner of Takeda Shingen (RSSSF, Wikipedia) – 'local warlord' is a simplification. Ventforet's 1999–2001 financial crisis deliberately not the main story. Cover: CC0 (uploader Waka77; author field says 'own work'), 4000x3000, 11 Dec 2010 – NOTE the match shown is a rugby Top League game (Kubota v Ricoh), alt text therefore says 'a match'; viewed as thumbnail, players small, no close-ups. Backup: '山梨中銀スタジアム (Yamanashi chuo bank stadium) - panoramio.jpg' (ローザ, CC BY 3.0, 4000x3000, 29 Aug 2010, evening sky over a full stand at a football match; one spectator partly visible in profile at bottom right – crop it).",
+ "style": {
+  "bg": "split",
+  "align": "left",
+  "header": "logo-right",
+  "order": "facts-first",
+  "motion": "panl",
+  "hook_y": 0.5,
+  "pace": 0.92,
+  "big_first": true,
+  "trans": [
+   "dissolve",
+   "smoothleft",
+   "fadeblack"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1217
+ },
+ "music": "own-04-lofi.mp3"
+}

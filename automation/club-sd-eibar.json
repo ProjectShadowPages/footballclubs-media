@@ -1,0 +1,112 @@
+{
+ "slug": "sd-eibar",
+ "name": "SD Eibar",
+ "short": "SD EIBAR",
+ "city": "Eibar",
+ "country": "SPAIN",
+ "flag_file": "Flag_of_Spain.svg",
+ "colours": [
+  [
+   0,
+   62,
+   140
+  ],
+  [
+   165,
+   20,
+   55
+  ]
+ ],
+ "accent": [
+  200,
+  30,
+  65
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Eibar1-0Lega2018.jpg",
+  "credit": "Photo: Miguelazo84 / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "a La Liga match at Ipurua stadium in Eibar on a sunny day, with a well-filled main stand, two tall blocks of flats and green mountains behind it"
+ },
+ "hook": [
+  "THIRD TIER IN 2013",
+  "LA LIGA IN 2014",
+  "*FANS BOUGHT SHARES"
+ ],
+ "story": {
+  "head": "FROM THIRD TIER TO LA LIGA",
+  "body": "Eibar went up from the third tier in 2013 and reached La Liga a year later. To take their place they had to raise about €1.7m, and fans worldwide bought shares."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "30 November 1940"
+  ],
+  [
+   "TOWN",
+   "Eibar, Basque Country"
+  ],
+  [
+   "GROUND",
+   "Ipurua (about 8,000 seats)"
+  ],
+  [
+   "COLOURS",
+   "Claret and blue"
+  ],
+  [
+   "NICKNAME",
+   "Armeros (The Gunsmiths)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "€1.7M",
+   "head": "RAISED BY FANS",
+   "body": "In 2014 fans in dozens of countries bought shares worth about €1.7 million so Eibar could play in La Liga."
+  },
+  {
+   "big": "1943",
+   "head": "A GIFT FROM BARÇA",
+   "body": "Eibar first played in red and white, but in 1943 they got Barcelona shirts and kept the claret and blue."
+  },
+  {
+   "big": "7",
+   "head": "SEASONS IN LA LIGA",
+   "body": "A town of about 27,000 people had a La Liga club for seven seasons, from 2014 to 2021."
+  }
+ ],
+ "question": "Would you buy a share in your local club?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/SD_Eibar",
+  "https://www.fcbarcelona.com/en/football/first-team/news/2149797/the-lowdown-on-sd-eibar",
+  "https://www.aljazeera.com/sports/2014/8/23/fans-fund-eibars-2-5m-requirement",
+  "https://www.aljazeera.com/amp/sports/2014/3/18/eibar-a-tiny-town-dreaming-big",
+  "https://fourfourtwo.com/news/eibar-raise-enough-capital-take-la-liga-place",
+  "https://fortune.com/2014/06/19/sd-eibar-soccer-crowdfunding/",
+  "https://www.publico.es/deportes/eibar-equipo-mundo.html",
+  "https://stadiumdb.com/stadiums/esp/estadio_municipal_de_ipurua",
+  "https://www.footballshirtculture.com/new-kits/sd-eibar-jersey-26-27-home-hummel.html",
+  "https://www.footballkitarchive.com/sd-eibar-2026-27-away-kit-488303/"
+ ],
+ "notes": "FALLBACK for 1. FC Heidenheim, which failed the sponsor check 29.12.2026: Lotto Baden-Württemberg extended as Heidenheim 'Platin Sponsor' until at least 2028-29, incl. an exclusive partnership for lotteries and gambling (wochenblatt-reporter.de, 4 Sep 2026) -> excluded, same logic as Arsenal/Betway. (Schmidt is still Heidenheim coach in Dec 2026 but leaves at the end of 2026-27; Heidenheim are in the 2. Bundesliga – bundesliga.com 3 Nov 2026, bulinews Dec 2026.) Sponsor check SD Eibar 29.12.2026 (2026-27): kit Hummel (renewed to 2030-31, footyheadlines 5 Jun 2026); front of shirt Smartlog, sleeve CentralAuto, lower back Galys (footballshirtculture.com); footballkitarchive lists only Smartlog for the away kit. No betting, casino or lottery sponsor found. Kirolbet (Basque bookmaker) had a stadium/web advertising deal in 2015-16/2016-17 (focusgn.com, 24 Aug 2016) – no sign it still runs; Spain's Real Decreto 958/2020 has banned betting shirt and stadium sponsorship for clubs since 2021-22. Official club site sdeibar.com could not be fetched (permission timeout), so the club's own partner page was not checked. Disputed details: share-buyer countries differ by date and source (Fortune June 2014: 37; FourFourTwo July 2014: more than 48; Público Aug 2014: 69; FC Barcelona: about 65) -> 'dozens of countries'. Amount: €1.7m capital increase (Fortune, FourFourTwo, Público €1,724,272.95); Wikipedia gives the total share-capital target as €2.15m and Al Jazeera '$2.5m' -> '€1.7m raised'. Town population: Al Jazeera about 27,000, Público about 28,000, FC Barcelona around 30,000 -> 'about 27,000'. Capacity: Wikipedia 8,164, stadiumdb and FC Barcelona 8,050 -> 'about 8,000'. Third tier 2012-13 (Segunda B): Al Jazeera Aug 2014 ('third division 14 months ago'), Fortune, Wikipedia. Seven La Liga seasons 2014-2021 (FC Barcelona, Wikipedia; they were relegated in 2015 but reprieved when Elche were demoted). 'Smallest town ever in La Liga' left out (FC Barcelona: 'strong claim'; Wikipedia: 'considered' until Huesca 2018). Civil War background left out. Cover: CC BY-SA 4.0, 4032x3024, 22 Sep 2018 (Eibar 1–0 Leganés), visually checked: main stand from the opposite side, players small, banner 'SD EIBAR 1940 · IPURUA 1947' and a small club crest on the stand banner at the far right. Backup: 'Ipurua 2016.jpg' (Gartxoak, CC BY-SA 4.0, 3264x2448, Eibar v Sevilla 2016, wooded hillside behind the stand; heads of a few spectators from behind in the bottom-left corner).",
+ "style": {
+  "bg": "split",
+  "align": "center",
+  "header": "logo-right",
+  "order": "profile-first",
+  "motion": "in",
+  "hook_y": 0.5,
+  "pace": 0.96,
+  "big_first": false,
+  "trans": [
+   "fade",
+   "slideleft",
+   "dissolve"
+  ],
+  "nfacts": 3,
+  "fact_order": "reverse",
+  "seed": 1196
+ },
+ "music": "own-01-warm.mp3"
+}

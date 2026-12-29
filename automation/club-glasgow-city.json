@@ -1,0 +1,112 @@
+{
+ "slug": "glasgow-city",
+ "name": "Glasgow City FC",
+ "short": "GLASGOW CITY",
+ "city": "Glasgow",
+ "country": "SCOTLAND",
+ "flag_file": "Flag_of_Scotland.svg",
+ "colours": [
+  [
+   240,
+   120,
+   20
+  ],
+  [
+   20,
+   20,
+   20
+  ]
+ ],
+ "accent": [
+  245,
+  130,
+  30
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Petershill Park, Glasgow (42171629050).jpg",
+  "credit": "Photo: Daniel from Glasgow, United Kingdom / Wikimedia Commons, CC BY 2.0",
+  "alt": "Petershill Park football ground in Glasgow under a cloudy sky, with a green artificial pitch and a small red-seated main stand"
+ },
+ "hook": [
+  "14 TITLES IN A ROW",
+  "STARTED BY",
+  "*TWO FRIENDS"
+ ],
+ "story": {
+  "head": "TWO FRIENDS, ONE CLUB",
+  "body": "Laura Montgomery and Carol Anne Stewart founded Glasgow City in 1998. From 2007–08 to 2020–21 the club won 14 Scottish titles in a row."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "1998"
+  ],
+  [
+   "CITY",
+   "Glasgow, Scotland"
+  ],
+  [
+   "LEAGUE",
+   "Scottish Women's Premier League"
+  ],
+  [
+   "GROUND",
+   "Petershill Park, Springburn"
+  ],
+  [
+   "COLOURS",
+   "Orange and black"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "14",
+   "head": "TITLES IN A ROW",
+   "body": "A 2–0 win over Rangers in June 2021 sealed their 14th consecutive Scottish league title."
+  },
+  {
+   "big": "16",
+   "head": "SCOTTISH TITLES",
+   "body": "In May 2023 an injury-time winner at Ibrox brought the club its 16th league title."
+  },
+  {
+   "big": "LAST 8",
+   "head": "IN EUROPE TWICE",
+   "body": "They reached the Women's Champions League quarter-finals in 2014–15 and 2019–20."
+  }
+ ],
+ "question": "Which women's team would you love to see win a league title?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Glasgow_City_F.C.",
+  "https://glasgowcityfc.co.uk/pages/our-story",
+  "https://glasgowcityfc.co.uk/blogs/latest/2021-6-6-city-seal-swpl-title-with-glasgow-derby-win",
+  "https://www.goal.com/en/news/behind-glasgow-citys-battle-for-scottish-football-supremacy-with-celtic-and-rangers/18tdh0zj63o121sx5oqs2dlm2q",
+  "https://www.skysports.com/football/news/11788/12886283/swpl-glasgow-city-secure-title-with-injury-time-goal-to-end-rangers-celtics-hopes",
+  "https://swpl.uk/news/rangers-0-1-glasgow-city-city-win-parks-swpl-title-with-dramatic-late-winner-at-ibrox-swpl",
+  "https://news.stv.tv/?p=303196",
+  "https://en.wikipedia.org/wiki/2023%E2%80%9324_Scottish_Women%27s_Premier_League",
+  "https://en.wikipedia.org/wiki/Petershill_Park",
+  "https://glasgowcityfc.co.uk/blogs/latest/gcfcxthebigstep"
+ ],
+ "notes": "Sponsor check 29.12.2026 (2026-27): kit Adidas (footyheadlines 10 and 30 Jul 2026; club kit pages sold via retailer Foudys); back of shirt CSS – Connelly Security Systems (club, 23 Sep 2025, first team + academy); J.P. Morgan was main sponsor with logo on matchday shirts from 2023-24 for two seasons (club, 1 Sep 2023); ALT is title partner of the 'City Collective' sponsor model (club 12 Nov 2025, bdaily 13 Nov 2025). Current front-of-shirt sponsor for 2026-27 not confirmed by any source. Commercial partners page: travel, property, restaurants, taxis, law firm, web host – no betting, casino or lottery partner. The club publicly opposes gambling advertising at its games and backs The Big Step (club, 23 Mar 2022). -> passes. BRIEF CORRECTION: the brief mentions a '2024 title' – Celtic won the 2023-24 SWPL (City third, Wikipedia); City were second in 2024-25 (Wikipedia). The last City title found is 2022-23 (Sky Sports 22 May 2023, SWPL 23 May 2023: 16th league title). Story therefore stops at 2023. Run: 14 straight titles 2007-08 to 2020-21 (club 2021 article '14th consecutive league title'; Wikipedia; Goal Mar 2020 '13 in a row' before the 14th). 2021-22 was won by Rangers (not cited as a fact). Founder spelling: Wikipedia 'Carol Anne Stewart', club site 'Carol-Anne Stewart'. Champions League quarter-finals 2014-15 (lost to PSG) and 2019-20: club 'Our story' + Wikipedia. Petershill capacity disputed (Wikipedia 901 in club infobox vs 1,000 / up to 2,000 on the ground's page) -> left out. Head coach inconsistent on Wikipedia (Leanne Ross vs Leanne Crichton) -> left out. Hook wording 'started by two friends': club 'Our story' calls the founders friends. Cover: CC BY 2.0 (Flickr, FlickreviewR-confirmed), 4608x3072, 11 Aug 2018, visually checked: main stand from across the pitch, a few spectators small and far away, no crest visible. Backup: 'Petershill Park, Glasgow (43932288042).jpg' (same author, CC BY 2.0, 4608x3072, corner view with goal and floodlight; one adult in a blue top walks mid-distance, not identifiable).",
+ "style": {
+  "bg": "blur",
+  "align": "left",
+  "header": "logo-left",
+  "order": "facts-first",
+  "motion": "out",
+  "hook_y": 0.4,
+  "pace": 1.0,
+  "big_first": true,
+  "trans": [
+   "circleopen",
+   "fade",
+   "slideup"
+  ],
+  "nfacts": 3,
+  "fact_order": "as-is",
+  "seed": 1210
+ },
+ "music": "own-06-piano.mp3"
+}

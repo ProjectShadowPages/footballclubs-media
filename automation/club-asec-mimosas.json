@@ -1,0 +1,111 @@
+{
+ "slug": "asec-mimosas",
+ "name": "ASEC Mimosas",
+ "short": "ASEC MIMOSAS",
+ "city": "Abidjan",
+ "country": "IVORY COAST",
+ "flag_file": "Flag_of_Côte_d'Ivoire.svg",
+ "colours": [
+  [
+   255,
+   204,
+   0
+  ],
+  [
+   20,
+   20,
+   20
+  ]
+ ],
+ "accent": [
+  255,
+  204,
+  0
+ ],
+ "logo": null,
+ "cover": {
+  "file": "Sol Beni 02.jpg",
+  "credit": "Photo: Ericcoul / Wikimedia Commons, CC BY-SA 4.0",
+  "alt": "a grass training pitch at ASEC Mimosas' Sol Béni centre in Abidjan under a cloudy sky, with a goal, a floodlight, a telecoms mast and low buildings behind"
+ },
+ "hook": [
+  "THE TOURÉ BROTHERS",
+  "CAME THROUGH",
+  "*ONE CLUB ACADEMY"
+ ],
+ "story": {
+  "head": "A CLUB THAT BUILDS PLAYERS",
+  "body": "In the early 1990s ASEC and coach Jean-Marc Guillou opened an academy at Sol Béni. In 1999 its teenagers beat Espérance 3–1 to win the African Super Cup."
+ },
+ "profile": [
+  [
+   "FOUNDED",
+   "1948"
+  ],
+  [
+   "CITY",
+   "Abidjan, Ivory Coast"
+  ],
+  [
+   "COLOURS",
+   "Yellow and black"
+  ],
+  [
+   "ACADEMY",
+   "Sol Béni, Abidjan"
+  ],
+  [
+   "LEAGUE TITLES",
+   "30 (latest 2026)"
+  ]
+ ],
+ "facts": [
+  {
+   "big": "108",
+   "head": "LEAGUE GAMES UNBEATEN",
+   "body": "Between 1989 and June 1994 ASEC played 108 league games without defeat, long regarded as a world record."
+  },
+  {
+   "big": "1998",
+   "head": "CHAMPIONS OF AFRICA",
+   "body": "ASEC won the CAF Champions League in 1998 with a team built largely on players from their own academy."
+  },
+  {
+   "big": "30",
+   "head": "NATIONAL TITLES",
+   "body": "In May 2026 ASEC won the Ivorian league title for the 30th time in the club's history."
+  }
+ ],
+ "question": "Which club academy has produced the best players in your country?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/ASEC_Mimosas",
+  "https://thesefootballtimes.co/2015/03/24/the-mimosifcom-academy-way/",
+  "https://www.afrik-foot.com/la-generation-guillou-du-football-ivoirien",
+  "https://www.rsssf.org/miscellaneous/unb-asec-108.html",
+  "https://www.afrik-foot.com/le-record-mondial-dinvincibilite-de-lasec-mimosas-battu-32-ans-apres",
+  "https://foot-africa.com/en/news/ivory-coast-asec-mimosas-clinch-their-30th-league-title-1192559/",
+  "https://www.koaci.com/article/2026/05/05/cote-divoire/sport/cote-divoire-ligue-1-lasec-mimosas-sacre-champion-de-la-saison-2025-2026-le-30e-titre-de-lhistoire_196374.html",
+  "https://www.footballkitarchive.com/asec-mimosas-kits-t13235/",
+  "https://www.footyheadlines.com/6380848601/asec-mimosas-26-27-home-away-kits.html"
+ ],
+ "notes": "REPLACEMENT chain 29.12.2026: Enyimba dropped – front-of-shirt sponsor Stake.com (crypto casino/betting; deal since Aug 2023, igamingtoday 22.09.2026: shirts 'still display Stake branding'). Hafia FC dropped – no current (2025-26/2026) kit or sponsor information found anywhere (footballkitarchive only 2015 and 2020-21), and the Guinean league cup is the 'Coupe de la Ligue LONAGUI' (national lottery) with league-supplied shirts 'aux couleurs de cette édition' (guineenews 01.07.2026) -> unclear with lottery hints. Simba SC dropped – Betway main shirt sponsor. Sponsor check ASEC 29.12.2026: kit Kappa (2025-26 and 2026-27, footyheadlines 04.08.2026), front-of-shirt Sipca (Ivorian company, listed as sponsor since 2017 on footballkitarchive; 2026-27 front branding shown but not named in the footyheadlines article). No sleeve/back sponsor documented; searches for ASEC + 1xBet/Betclic/PremierBet found no link. DOUBT: the Ivorian top flight is branded 'Ligue 1 LONACI' (national lottery is league title sponsor); not a club sponsor, but a league sleeve patch on match shirts could not be ruled out – main run to decide. Academy founding year disputed: 1993 (These Football Times, Wikipedia) vs 1994 (Afrik-Foot) -> 'early 1990s'. Touré brothers as academy graduates: Afrik-Foot (Kolo and Yaya listed) and Wikipedia. 1999 Super Cup: Afrik-Foot (3–1, oldest player 18) and These Football Times (all-academy side). 108 run: RSSSF (96 W, 12 D, ended 19.06.1994 by SO Armée), Afrik-Foot 22.08.2026 says the 'world record' was broken by Johor Darul Ta'zim (109) after 32 years -> worded 'long regarded as a world record'. 30th title won 04.05.2026 (foot-africa, Koaci). Founded 29 April 1948 (Wikipedia only). Cover CC BY-SA 4.0, 4480x2016, 18.04.2022, 'Une vue des infrastructures sportives de Sol Béni'; viewed as thumbnail (empty pitch, no people). Backups: 'Sol Beni 01.jpg' (Ericcoul, CC BY-SA 4.0, 4000x2000, same site with ad boards in foreground); 'AbidjanStade.JPG' (Zenman, CC BY-SA 3.0/GFDL, 1200x1600 portrait, aerial of Stade Félix Houphouët-Boigny, ASEC's home ground; not visually checked). 'Stade Félix Houphouët-Boigny 3.jpg' (CC BY 4.0) is NOT suitable – it shows decorations outside the stadium.",
+ "style": {
+  "bg": "panel",
+  "align": "center",
+  "header": "logo-left",
+  "order": "profile-first",
+  "motion": "panr",
+  "hook_y": 0.46,
+  "pace": 1.04,
+  "big_first": false,
+  "trans": [
+   "smoothup",
+   "fadeblack",
+   "wipeleft"
+  ],
+  "nfacts": 3,
+  "fact_order": "middle-first",
+  "seed": 1203
+ },
+ "music": "own-08-hardrock.mp3"
+}
