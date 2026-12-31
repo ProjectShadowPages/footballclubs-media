@@ -48,3 +48,6 @@
 - Photos: Commons API 429 all run; thumbs downloaded with long retries. Portland cover switched to the pregame photo (Socccc, CC0), cached file cropped to the top 1150 px to cut the crest tifo on the pitch. Kofu photo shows a rugby match at the same stadium (alt text says so).
 - Learnings 1b: early-December origin/people Shorts lead (Kaizer Chiefs 275, Athletic 251, Kashima 244); pure record/"first/oldest" titles weakest (KC Current 32, Sheffield 38, Al Ahly 43); Auckland City underdog Short has by far the best average view duration (16 s). This week: underdog and people hooks.
 - 2026-12-30: TikTok footballclubs_oftheworld in Metricool verbunden (persönlich). 7 TikTok-Posts 31.12.–06.01. manuell eingeplant (~19:00, gleiche Videos wie YouTube-Shorts). Ab Wochenlauf 05.01. 6 Posts/Tag inkl. TikTok (RUN-week.md + Trigger-Prompt angepasst).
+
+## 31.12.2026 – META test decided (Lars)
+- Instagram, Facebook and Threads: 1 image post (carousel of the 4 slides in 4:5) every 3 days from 04.01.2027, no video. New automation/make_meta.py; rules in RUN-week.md (META TEST). Networks not yet connected in Metricool brand 8567668 – posts are only scheduled for connected networks. 4:5 versions for 04.01 (Eibar), 07.01 (Kofu) and 10.01 (Portland Thorns) already built.
